@@ -3412,6 +3412,58 @@ const JOBS_DATA = [
     "description": "Job title: MSK Physiotherapist - Visa Sponsorship/Relocation Assist - Regional NSW Working Hours: FT 38 hours/week Salary: Up to $100K per annum plus super  travel allowance  relocation assistance Location: Regional SA R..."
   },
   {
+    "id": "adzuna-5977737534",
+    "title": "Mental Health Occupational Therapist",
+    "company": "Healthcare Professionals Group",
+    "logoInitial": "H",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$90,000 - $110,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "252411",
+    "posted": "2026-11-25",
+    "slug": "sydney-mental-health-occupational-therapist-482-186-sponsorship",
+    "url": "jobs/sydney-mental-health-occupational-therapist-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5977737534?utm_medium=api&utm_source=13c876f1",
+    "description": "Are you an Occupational Therapist passionate about mental health and helping people achieve greater independence, confidence and wellbeing? We are recruiting for a Mental Health Occupational Therapist to join a supportiv..."
+  },
+  {
+    "id": "adzuna-5976049676",
+    "title": "Registered Nurse ED / Acute / Aged Care",
+    "company": "Murrumbidgee Local Health District",
+    "logoInitial": "M",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "254415",
+    "posted": "2026-11-23",
+    "slug": "sydney-registered-nurse-ed-acute-aged-care-482-186-sponsorship",
+    "url": "jobs/sydney-registered-nurse-ed-acute-aged-care-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5976049676?utm_medium=api&utm_source=13c876f1",
+    "description": "Registered Nurse - Registered Nurse ED / Acute / Aged Care Join our close-knit team in Lockhart, where no two days are the same and your skills make a genuine difference to the lives of rural patients and communities. As..."
+  },
+  {
     "id": "adzuna-5967976865",
     "title": "Psychologist - Australia",
     "company": "Worldwise Talent",
@@ -3436,6 +3488,162 @@ const JOBS_DATA = [
     "url": "jobs/perth-psychologist-australia-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5967976865?utm_medium=api&utm_source=13c876f1",
     "description": "Assessment and disability Psychology across Australia About the role Community and disability psychology roles, placed with Australian employers who sponsor qualified psychologists. The primary focus is psychological ass..."
+  },
+  {
+    "id": "adzuna-5967836590",
+    "title": "Professional Chef / Cook (Contract) - Warrnambool VIC",
+    "company": "Austcorp Executive",
+    "logoInitial": "A",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "hospitality",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$88,920 - $98,800 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "351311",
+    "posted": "2026-11-17",
+    "slug": "melbourne-professional-chef-cook-contract-warrnambool-vic-482-186-sponsorship",
+    "url": "jobs/melbourne-professional-chef-cook-contract-warrnambool-vic-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5967836590?utm_medium=api&utm_source=13c876f1",
+    "description": "Are you a Chef or Cook based in Warrnambool, VIC? AustCorp HealthCare is currently looking for a Cook or Chef to work with our trusted aged care client in Warrnambool in regional Victoria for 2 months, morning & Afternoo..."
+  },
+  {
+    "id": "adzuna-5965488619",
+    "title": "Registered Mental Health Nurse",
+    "company": "Sentio Recruit",
+    "logoInitial": "S",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$86,000 - $107,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "254415",
+    "posted": "2026-11-14",
+    "slug": "melbourne-registered-mental-health-nurse-482-186-sponsorship",
+    "url": "jobs/melbourne-registered-mental-health-nurse-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5965488619?utm_medium=api&utm_source=13c876f1",
+    "description": "Registered Mental Health Nurse (RPN2/3) - Melbourne, Victoria About the Opportunity Are you a values-driven Registered Mental Health Nurse ready to build upon your post-registration nursing experience? With several oppor..."
+  },
+  {
+    "id": "adzuna-5964771981",
+    "title": "Associate Nurse Unit Manager (RN3) Mental Health",
+    "company": "Sentio Recruit",
+    "logoInitial": "S",
+    "location": "Hobart, TAS",
+    "state": "TAS",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$120,000 - $125,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "254415",
+    "posted": "2026-11-14",
+    "slug": "hobart-associate-nurse-unit-manager-rn3-mental-health-482-494-sponsorship",
+    "url": "jobs/hobart-associate-nurse-unit-manager-rn3-mental-health-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5964771981?utm_medium=api&utm_source=13c876f1",
+    "description": "Associate Nurse Unit Manager - Mental Health About the Opportunity Are you a values‑driven Registered Psychiatric Nurse looking to deepen your expertise and contribute to a service undergoing significant growth? With mul..."
+  },
+  {
+    "id": "adzuna-5964770330",
+    "title": "Associate Nurse Unit Manager (RN3) Mental Health",
+    "company": "Sentio Recruit",
+    "logoInitial": "S",
+    "location": "Perth, WA",
+    "state": "WA",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$120,000 - $125,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "254415",
+    "posted": "2026-11-14",
+    "slug": "perth-associate-nurse-unit-manager-rn3-mental-health-482-494-sponsorship",
+    "url": "jobs/perth-associate-nurse-unit-manager-rn3-mental-health-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5964770330?utm_medium=api&utm_source=13c876f1",
+    "description": "Associate Nurse Unit Manager - Mental Health About the Opportunity Are you a values‑driven Registered Psychiatric Nurse looking to deepen your expertise and contribute to a service undergoing significant growth? With mul..."
+  },
+  {
+    "id": "adzuna-5964763229",
+    "title": "Associate Nurse Unit Manager (RN3) Mental Health",
+    "company": "Sentio Recruit",
+    "logoInitial": "S",
+    "location": "Adelaide, SA",
+    "state": "SA",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$120,000 - $125,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "254415",
+    "posted": "2026-11-14",
+    "slug": "adelaide-associate-nurse-unit-manager-rn3-mental-health-482-494-sponsorship",
+    "url": "jobs/adelaide-associate-nurse-unit-manager-rn3-mental-health-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5964763229?utm_medium=api&utm_source=13c876f1",
+    "description": "Associate Nurse Unit Manager - Mental Health About the Opportunity Are you a values‑driven Registered Psychiatric Nurse looking to deepen your expertise and contribute to a service undergoing significant growth? With mul..."
+  },
+  {
+    "id": "adzuna-5964752718",
+    "title": "Associate Nurse Unit Manager (RN3) Mental Health",
+    "company": "Sentio Recruit",
+    "logoInitial": "S",
+    "location": "Darwin, NT",
+    "state": "NT",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$120,000 - $125,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "254415",
+    "posted": "2026-11-14",
+    "slug": "darwin-associate-nurse-unit-manager-rn3-mental-health-482-494-sponsorship",
+    "url": "jobs/darwin-associate-nurse-unit-manager-rn3-mental-health-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5964752718?utm_medium=api&utm_source=13c876f1",
+    "description": "Associate Nurse Unit Manager - Mental Health About the Opportunity Are you a values‑driven Registered Psychiatric Nurse looking to deepen your expertise and contribute to a service undergoing significant growth? With mul..."
   },
   {
     "id": "adzuna-5964159637",
@@ -3490,6 +3698,32 @@ const JOBS_DATA = [
     "description": "Are you an experienced Chef looking for your next career move? Do you want to work with an employer who will sponsor you through to the 186 visa? Are you currently on a 485 Graduate Visa or a 482 Skills in Demand Visa? A..."
   },
   {
+    "id": "adzuna-5956527430",
+    "title": "Mobile Podiatrist | Melbourne",
+    "company": "HealthcareLink Support",
+    "logoInitial": "H",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$100,000 - $115,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "252611",
+    "posted": "2026-11-07",
+    "slug": "melbourne-mobile-podiatrist-melbourne-482-186-sponsorship",
+    "url": "jobs/melbourne-mobile-podiatrist-melbourne-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5956527430?utm_medium=api&utm_source=13c876f1",
+    "description": "Job title: Mobile Podiatrist Job type: Full time or part time Job setting: Community and home visits Salary offer: $100,000 – $115,000  super (pro-rata for part-time) Location: Melbourne About the company: Our client is ..."
+  },
+  {
     "id": "adzuna-5946736579",
     "title": "Year 1 Primary Teacher",
     "company": "HARKE Recruitment",
@@ -3540,6 +3774,32 @@ const JOBS_DATA = [
     "url": "jobs/melbourne-education-support-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5946574130?utm_medium=api&utm_source=13c876f1",
     "description": "Location Profile Nganboo Borron School is located at 2 Frome Cr, Werribee, and supports students with mild to profound intellectual disabilities in the Wyndham area. Students access specialised education services and hig..."
+  },
+  {
+    "id": "adzuna-5945873202",
+    "title": "Associate Nurse Unit Manager (RN3) Mental Health",
+    "company": "Sentio Recruit",
+    "logoInitial": "S",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$120,000 - $125,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "254415",
+    "posted": "2026-10-30",
+    "slug": "sydney-associate-nurse-unit-manager-rn3-mental-health-482-186-sponsorship",
+    "url": "jobs/sydney-associate-nurse-unit-manager-rn3-mental-health-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5945873202?utm_medium=api&utm_source=13c876f1",
+    "description": "Associate Nurse Unit Manager - Mental Health About the Opportunity Are you a values‑driven Registered Psychiatric Nurse looking to deepen your expertise and contribute to a service undergoing significant growth? With mul..."
   },
   {
     "id": "jooble-6602566445014611949",
@@ -10458,6 +10718,32 @@ const JOBS_DATA = [
     "description": ""
   },
   {
+    "id": "adzuna-5903363971",
+    "title": "Heavy Vehicle / Truck Driver (HR / HC / MC)",
+    "company": "Digital Aicademy",
+    "logoInitial": "D",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "trades",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$79,500 - $85,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "733111",
+    "posted": "2026-09-30",
+    "slug": "melbourne-heavy-vehicle-truck-driver-hr-hc-mc-482-186-sponsorship",
+    "url": "jobs/melbourne-heavy-vehicle-truck-driver-hr-hc-mc-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5903363971?utm_medium=api&utm_source=13c876f1",
+    "description": "Position Title: Heavy Vehicle / Truck Driver (HR / HC / MC) Location: Melbourne, Victoria, Australia Employment Type: Full-Time Salary: Up to $79,500-$85,000 AUD per annum (approx. ₹50 Lakhs INR)  12% Superannuation  Dri..."
+  },
+  {
     "id": "adzuna-5903363005",
     "title": "Auto Mechanic / Heavy Commercial Mechanic",
     "company": "Chelsea AiCademy",
@@ -10612,6 +10898,32 @@ const JOBS_DATA = [
     "url": "jobs/melbourne-podiatrist-melbourne-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5903359244?utm_medium=api&utm_source=13c876f1",
     "description": ""
+  },
+  {
+    "id": "adzuna-5903358259",
+    "title": "Licensed / Qualified Electrician",
+    "company": "Digital Aicademy",
+    "logoInitial": "D",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "trades",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$100,000 - $120,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "341111",
+    "posted": "2026-09-30",
+    "slug": "melbourne-licensed-qualified-electrician-482-186-sponsorship",
+    "url": "jobs/melbourne-licensed-qualified-electrician-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5903358259?utm_medium=api&utm_source=13c876f1",
+    "description": "Position Title: Licensed / Qualified Electrician Location: Melbourne, Victoria, Australia Employment Type: Full-Time Salary: Up to $100,000-120,000 AUD per annum (approx. ₹50 Lakhs INR)  12% Superannuation  Penalties Abo..."
   },
   {
     "id": "adzuna-5903357974",
@@ -11030,58 +11342,6 @@ const JOBS_DATA = [
     "description": ""
   },
   {
-    "id": "adzuna-5902215739",
-    "title": "General Practitioner (VR) | Newstead | Launceston, TAS",
-    "company": "Ochre Recruitment",
-    "logoInitial": "O",
-    "location": "Hobart, TAS",
-    "state": "TAS",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "253111",
-    "posted": "2026-09-29",
-    "slug": "hobart-general-practitioner-vr-newstead-launceston-tas-482-494-sponsorship",
-    "url": "jobs/hobart-general-practitioner-vr-newstead-launceston-tas-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5902215739?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
-    "id": "jooble-522675594270398885",
-    "title": "Structural Manager",
-    "company": "Invictus People",
-    "logoInitial": "I",
-    "location": "Brisbane, QLD",
-    "state": "QLD",
-    "category": "engineering",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$200,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "233211",
-    "posted": "2026-09-29",
-    "slug": "brisbane-structural-manager-482-494-sponsorship",
-    "url": "jobs/brisbane-structural-manager-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/522675594270398885",
-    "description": ""
-  },
-  {
     "id": "jooble--7074491833203536227",
     "title": "Senior Client Funding Operations Specialist",
     "company": "TMGM",
@@ -11342,58 +11602,6 @@ const JOBS_DATA = [
     "description": " ASX: Powering Australia's financial markets  Why join the ASX?\r\n When you join ASX, you’re joining a company with a strong purpose – to power a stronger economic future by enabling a fair and dynamic marketplace for all..."
   },
   {
-    "id": "adzuna-5901617645",
-    "title": "fixed plant fitter",
-    "company": "MOLMUC Integrated Engineering Pty Ltd",
-    "logoInitial": "M",
-    "location": "Perth, WA",
-    "state": "WA",
-    "category": "trades",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$118,560 - $138,320 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "323212",
-    "posted": "2026-09-28",
-    "slug": "perth-fixed-plant-fitter-482-494-sponsorship",
-    "url": "jobs/perth-fixed-plant-fitter-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5901617645?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5901612088",
-    "title": "Correctional Permanent vacancies available | Sponsorship available | RNs",
-    "company": "SustainHealth Recruitment",
-    "logoInitial": "S",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$90,000 - $114,379 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-28",
-    "slug": "sydney-correctional-permanent-vacancies-available-sponsorship-available-rns-482-186-sponsorship",
-    "url": "jobs/sydney-correctional-permanent-vacancies-available-sponsorship-available-rns-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5901612088?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
     "id": "adzuna-5901611859",
     "title": "Dentist - Maroubra",
     "company": "ForHealth Group",
@@ -11417,32 +11625,6 @@ const JOBS_DATA = [
     "slug": "sydney-dentist-maroubra-482-186-sponsorship",
     "url": "jobs/sydney-dentist-maroubra-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5901611859?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5901243388",
-    "title": "ASPIRE Associate - Sales & Commercial",
-    "company": "Baker Hughes",
-    "logoInitial": "B",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "225113",
-    "posted": "2026-09-28",
-    "slug": "sydney-aspire-associate-sales-commercial-482-186-sponsorship",
-    "url": "jobs/sydney-aspire-associate-sales-commercial-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5901243388?utm_medium=api&utm_source=13c876f1",
     "description": ""
   },
   {
@@ -11550,32 +11732,6 @@ const JOBS_DATA = [
     "description": ""
   },
   {
-    "id": "adzuna-5899229073",
-    "title": "Senior Emergency Veterinarian | Greencross Veterinary Hospital - Werribee",
-    "company": "Greencross Pet Wellness Company",
-    "logoInitial": "G",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "234711",
-    "posted": "2026-09-26",
-    "slug": "sydney-senior-emergency-veterinarian-greencross-veterinary-hospital-werribee-482-186-sponsorship",
-    "url": "jobs/sydney-senior-emergency-veterinarian-greencross-veterinary-hospital-werribee-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5899229073?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
     "id": "adzuna-5896453219",
     "title": "Registered Nurse Swansea Part Time / Casual",
     "company": "Celebrate Health Care",
@@ -11628,32 +11784,6 @@ const JOBS_DATA = [
     "description": "Consultant Psychiatrist – Inpatient Mental Health Location: Albury Wodonga, NSW/VIC Border Region, Australia Employment Type: Permanent Full-Time (part-time hours negotiable) Start Date: Negotiable Salary: Competitive (a..."
   },
   {
-    "id": "adzuna-5894810090",
-    "title": "Category Manager",
-    "company": "Likewize",
-    "logoInitial": "L",
-    "location": "Melbourne, VIC",
-    "state": "VIC",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-23",
-    "slug": "melbourne-category-manager-482-186-sponsorship",
-    "url": "jobs/melbourne-category-manager-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5894810090?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
     "id": "adzuna-5893966177",
     "title": "English & Drama Teacher",
     "company": "Technical Focus Pty Ltd t/as Talent Focus",
@@ -11677,32 +11807,6 @@ const JOBS_DATA = [
     "slug": "sydney-english-drama-teacher-482-186-sponsorship",
     "url": "jobs/sydney-english-drama-teacher-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5893966177?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5893580952",
-    "title": "Dental Assistant",
-    "company": "Woods Co",
-    "logoInitial": "W",
-    "location": "Melbourne, VIC",
-    "state": "VIC",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "252312",
-    "posted": "2026-09-22",
-    "slug": "melbourne-dental-assistant-482-186-sponsorship",
-    "url": "jobs/melbourne-dental-assistant-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5893580952?utm_medium=api&utm_source=13c876f1",
     "description": ""
   },
   {
@@ -11836,32 +11940,6 @@ const JOBS_DATA = [
     "description": ""
   },
   {
-    "id": "adzuna-5890015657",
-    "title": "Trainee Seafood Processor",
-    "company": "Frontline Recruitment",
-    "logoInitial": "F",
-    "location": "Brisbane, QLD",
-    "state": "QLD",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-19",
-    "slug": "brisbane-trainee-seafood-processor-482-494-sponsorship",
-    "url": "jobs/brisbane-trainee-seafood-processor-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5890015657?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
     "id": "adzuna-5887150593",
     "title": "Corporate After Hours Consultant",
     "company": "Flight Centre Travel Group",
@@ -11940,32 +12018,6 @@ const JOBS_DATA = [
     "description": ""
   },
   {
-    "id": "adzuna-5887137933",
-    "title": "Software Engineer (Model Deployment)",
-    "company": "coreflow",
-    "logoInitial": "C",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "technology",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "261313",
-    "posted": "2026-09-17",
-    "slug": "sydney-software-engineer-model-deployment-482-186-sponsorship",
-    "url": "jobs/sydney-software-engineer-model-deployment-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5887137933?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
     "id": "adzuna-5887136141",
     "title": "Travel Operations Specialist - Content",
     "company": "Flight Centre Travel Group",
@@ -12041,58 +12093,6 @@ const JOBS_DATA = [
     "slug": "perth-product-support-operations-representative-482-494-sponsorship",
     "url": "jobs/perth-product-support-operations-representative-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/land/ad/5884626470?se=VDNJ-nXB8RG6ObUVOas6lg&utm_medium=api&utm_source=13c876f1&v=05C46910F744160BC88EB792E794633FE4162D73",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5884506971",
-    "title": "REGISTERED NURSE - RESIDENTIAL AGED CARE",
-    "company": "McLean Care",
-    "logoInitial": "M",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254415",
-    "posted": "2026-09-15",
-    "slug": "sydney-registered-nurse-residential-aged-care-482-186-sponsorship",
-    "url": "jobs/sydney-registered-nurse-residential-aged-care-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5884506971?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
-    "id": "jooble--6741752858076328875",
-    "title": "Claims Change Manager",
-    "company": "BNB Chain",
-    "logoInitial": "B",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-15",
-    "slug": "sydney-claims-change-manager-482-186-sponsorship",
-    "url": "jobs/sydney-claims-change-manager-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-6741752858076328875",
     "description": ""
   }
 ];
