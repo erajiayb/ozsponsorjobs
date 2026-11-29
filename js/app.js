@@ -6,6 +6,240 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "jooble--6507377884823238225",
+    "title": "Receptionist",
+    "company": "Copper Contact Center",
+    "logoInitial": "C",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$56,316 - $62,244 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "542111",
+    "posted": "2026-11-29",
+    "slug": "sydney-receptionist-482-186-sponsorship",
+    "url": "jobs/sydney-receptionist-482-186-sponsorship.html",
+    "apply_url": "https://jooble.org/jdp/-6507377884823238225",
+    "description": "Copper Contact Center, a customer contact center in Sydney, Australia, is hiring a Receptionist (3 openings). You will keep our office running smoothly and welcome every visitor.\n\nWhat you will do:\n- Greet visitors and a..."
+  },
+  {
+    "id": "jooble-3506629167056569095",
+    "title": "Mechanical Design Engineer - Semiconductor & Vacuum Hardware",
+    "company": "micro1",
+    "logoInitial": "M",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "trades",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$177,840 - $306,280 AUD",
+    "type": "Temporary",
+    "verifiedSponsor": false,
+    "anzsco": "321212",
+    "posted": "2026-11-29",
+    "slug": "sydney-mechanical-design-engineer-semiconductor-vacuum-hardware-482-186-sponsorship",
+    "url": "jobs/sydney-mechanical-design-engineer-semiconductor-vacuum-hardware-482-186-sponsorship.html",
+    "apply_url": "https://jooble.org/jdp/3506629167056569095",
+    "description": " Mechanical design engineers from semiconductor equipment and vacuum hardware create original CNC part packages for a client project in that field. Each part is new, hard to machine and production grade, with a full GD&T..."
+  },
+  {
+    "id": "jooble-7134977951949263193",
+    "title": "Optomechanical Design Engineer - Precision CNC Parts (Remote)",
+    "company": "micro1",
+    "logoInitial": "M",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "trades",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$177,840 - $306,280 AUD",
+    "type": "Temporary",
+    "verifiedSponsor": false,
+    "anzsco": "323212",
+    "posted": "2026-11-29",
+    "slug": "sydney-optomechanical-design-engineer-precision-cnc-parts-remote-482-186-sponsorship",
+    "url": "jobs/sydney-optomechanical-design-engineer-precision-cnc-parts-remote-482-186-sponsorship.html",
+    "apply_url": "https://jooble.org/jdp/7134977951949263193",
+    "description": " Optomechanical and mechanical design engineers from precision optics create original CNC part packages for a client project in that field. Each package is a new, difficult machined part, such as a precision mount where ..."
+  },
+  {
+    "id": "jooble--3461891951407815989",
+    "title": "Mechanical Design Engineer - Aerospace CNC Parts",
+    "company": "micro1",
+    "logoInitial": "M",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "trades",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$177,840 - $306,280 AUD",
+    "type": "Temporary",
+    "verifiedSponsor": false,
+    "anzsco": "323212",
+    "posted": "2026-11-29",
+    "slug": "sydney-mechanical-design-engineer-aerospace-cnc-parts-482-186-sponsorship",
+    "url": "jobs/sydney-mechanical-design-engineer-aerospace-cnc-parts-482-186-sponsorship.html",
+    "apply_url": "https://jooble.org/jdp/-3461891951407815989",
+    "description": " Senior design engineers from aerospace and space hardware create original CNC part packages for a client, with no AI background needed. Each package is a demanding machined part designed from scratch, of the kind used i..."
+  },
+  {
+    "id": "jooble--7916959747459335905",
+    "title": "Mechanical Design Engineer - Robotics CNC Parts (Remote)",
+    "company": "micro1",
+    "logoInitial": "M",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "trades",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$177,840 - $306,280 AUD",
+    "type": "Temporary",
+    "verifiedSponsor": false,
+    "anzsco": "323212",
+    "posted": "2026-11-29",
+    "slug": "sydney-mechanical-design-engineer-robotics-cnc-parts-remote-482-186-sponsorship",
+    "url": "jobs/sydney-mechanical-design-engineer-robotics-cnc-parts-remote-482-186-sponsorship.html",
+    "apply_url": "https://jooble.org/jdp/-7916959747459335905",
+    "description": " Senior mechanical engineers from the robotics industry design original CNC parts for a client project in robotics, with no AI experience needed. Each package is a new, difficult machined robotics part with a GD&T drawin..."
+  },
+  {
+    "id": "jooble-5825397267933586050",
+    "title": "Store Manager",
+    "company": "Bramble Market",
+    "logoInitial": "B",
+    "location": "Adelaide, SA",
+    "state": "SA",
+    "category": "management",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$61,256 - $75,088 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-11-29",
+    "slug": "adelaide-store-manager-482-494-sponsorship",
+    "url": "jobs/adelaide-store-manager-482-494-sponsorship.html",
+    "apply_url": "https://jooble.org/jdp/5825397267933586050",
+    "description": "Bramble Market, a neighborhood supermarket in Adelaide, Australia, is hiring a Store Manager. You will lead the store team, keep shelves full and make every visit a good one.\n\nWhat you will do:\n- Open and close the store..."
+  },
+  {
+    "id": "jooble--3353207312457169215",
+    "title": "Product Marketing Manager",
+    "company": "Buildkite",
+    "logoInitial": "B",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$200,000 - $220,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "131112",
+    "posted": "2026-11-29",
+    "slug": "sydney-product-marketing-manager-482-186-sponsorship",
+    "url": "jobs/sydney-product-marketing-manager-482-186-sponsorship.html",
+    "apply_url": "https://jooble.org/jdp/-3353207312457169215",
+    "description": " About Buildkite  Buildkite's CI platform is trusted by the world's leading engineering teams, helping ship software used by more than 1 billion people every day. Companies including Canva, Meta, Mistral AI, and NVIDIA r..."
+  },
+  {
+    "id": "jooble-5352472856448935443",
+    "title": "Assistant Restaurant Manager",
+    "company": "Delta Restaurant Group",
+    "logoInitial": "D",
+    "location": "Hobart, TAS",
+    "state": "TAS",
+    "category": "hospitality",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$65,208 - $78,052 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "141111",
+    "posted": "2026-11-29",
+    "slug": "hobart-assistant-restaurant-manager-482-494-sponsorship",
+    "url": "jobs/hobart-assistant-restaurant-manager-482-494-sponsorship.html",
+    "apply_url": "https://jooble.org/jdp/5352472856448935443",
+    "description": "Delta Restaurant Group, a restaurant group in Hobart, Australia, is hiring an Assistant Restaurant Manager (3 openings). You will lead the front-of-house team and make sure every guest leaves happy.\n\nWhat you will do:\n- ..."
+  },
+  {
+    "id": "jooble--3086171165989535424",
+    "title": "Customer Service Advisor",
+    "company": "Arbor Motors",
+    "logoInitial": "A",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$59,280 - $64,220 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-11-29",
+    "slug": "sydney-customer-service-advisor-482-186-sponsorship",
+    "url": "jobs/sydney-customer-service-advisor-482-186-sponsorship.html",
+    "apply_url": "https://jooble.org/jdp/-3086171165989535424",
+    "description": "Arbor Motors, a car repair workshop in Sydney, Australia, is hiring a Customer Service Advisor (2 openings). You will help customers by phone, chat and email in a friendly, supportive team.\n\nWhat you will do:\n- Answer ca..."
+  },
+  {
     "id": "jooble--2597799604064261301",
     "title": "Administrative Assistant",
     "company": "Bramble Tutors",
