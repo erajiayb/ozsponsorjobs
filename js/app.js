@@ -6,6 +6,32 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-5982905133",
+    "title": "Cook/chef",
+    "company": "Tandoor&Thai",
+    "logoInitial": "T",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "hospitality",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "351311",
+    "posted": "2026-11-30",
+    "slug": "melbourne-cookchef-482-186-sponsorship",
+    "url": "jobs/melbourne-cookchef-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5982905133?utm_medium=api&utm_source=13c876f1",
+    "description": "NOW HIRING – COOK (FULL-TIME) TANDOOR & THAI – WHITTLESEA, VIC Employer: IFT FOODWORKS PTY LTD Trading Name: Tandoor & Thai Position: Cook (ANZSCO 351411) Location: Shop 2A, 24 Church Street, Whittlesea VIC 3757 Employme..."
+  },
+  {
     "id": "adzuna-5982724942",
     "title": "Registered Nurse - Sponsorship Opportunity - Forbes NSW",
     "company": "Catholic Healthcare",
