@@ -6,6 +6,136 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-5983549124",
+    "title": "Heavy Diesel Mechanics",
+    "company": "Mechanics Recruitment",
+    "logoInitial": "M",
+    "location": "Perth, WA",
+    "state": "WA",
+    "category": "trades",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "321212",
+    "posted": "2026-12-01",
+    "slug": "perth-heavy-diesel-mechanics-482-494-sponsorship",
+    "url": "jobs/perth-heavy-diesel-mechanics-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5983549124?utm_medium=api&utm_source=13c876f1",
+    "description": "Multiple Permanent Positions in Kwinana & Kalgoorlie, WA Sponsorship Available | Relocation Support for Kalgoorlie Roles Are you a skilled Heavy Diesel Mechanic looking for your next opportunity? We have multiple permane..."
+  },
+  {
+    "id": "adzuna-5983398090",
+    "title": "SPEECH PATHOLOGISTS | AUSTRALIA-WIDE",
+    "company": "Henderson Recruitment Pty Ltd t/a Henderson Healthcare",
+    "logoInitial": "H",
+    "location": "Brisbane, QLD",
+    "state": "QLD",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$80,000 - $110,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-12-01",
+    "slug": "brisbane-speech-pathologists-australia-wide-482-494-sponsorship",
+    "url": "jobs/brisbane-speech-pathologists-australia-wide-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5983398090?utm_medium=api&utm_source=13c876f1",
+    "description": "SPEECH PATHOLOGISTS | AUSTRALIA-WIDE New Graduates & Experienced Clinicians Welcome We are partnered with two highly regarded community-based Allied Health providers, seeking Speech Pathologists to join their growing tea..."
+  },
+  {
+    "id": "adzuna-5983398020",
+    "title": "SPEECH PATHOLOGISTS | AUSTRALIA-WIDE",
+    "company": "Henderson Recruitment Pty Ltd t/a Henderson Healthcare",
+    "logoInitial": "H",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$80,000 - $110,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-12-01",
+    "slug": "sydney-speech-pathologists-australia-wide-482-186-sponsorship",
+    "url": "jobs/sydney-speech-pathologists-australia-wide-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5983398020?utm_medium=api&utm_source=13c876f1",
+    "description": "SPEECH PATHOLOGISTS | AUSTRALIA-WIDE New Graduates & Experienced Clinicians Welcome We are partnered with two highly regarded community-based Allied Health providers, seeking Speech Pathologists to join their growing tea..."
+  },
+  {
+    "id": "adzuna-5983397996",
+    "title": "SPEECH PATHOLOGISTS | AUSTRALIA-WIDE",
+    "company": "Henderson Recruitment Pty Ltd t/a Henderson Healthcare",
+    "logoInitial": "H",
+    "location": "Perth, WA",
+    "state": "WA",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$80,000 - $110,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-12-01",
+    "slug": "perth-speech-pathologists-australia-wide-482-494-sponsorship",
+    "url": "jobs/perth-speech-pathologists-australia-wide-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5983397996?utm_medium=api&utm_source=13c876f1",
+    "description": "SPEECH PATHOLOGISTS | AUSTRALIA-WIDE New Graduates & Experienced Clinicians Welcome We are partnered with two highly regarded community-based Allied Health providers, seeking Speech Pathologists to join their growing tea..."
+  },
+  {
+    "id": "adzuna-5983259798",
+    "title": "Toowoomba MM2/DPA GP – High Earning, Regional Role",
+    "company": "Alecto Australia Medical Recruitment",
+    "logoInitial": "A",
+    "location": "Brisbane, QLD",
+    "state": "QLD",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-11-30",
+    "slug": "brisbane-toowoomba-mm2dpa-gp-high-earning-regional-role-482-494-sponsorship",
+    "url": "jobs/brisbane-toowoomba-mm2dpa-gp-high-earning-regional-role-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5983259798?utm_medium=api&utm_source=13c876f1",
+    "description": "Alecto Australia Medical Recruitment invites you to join a growing regional GP practice in Toowoomba, QLD. The clinic operates in a DPA/MM2 area with a strong patient base and flexible clinical interests. You’ll work wit..."
+  },
+  {
     "id": "adzuna-5982905133",
     "title": "Cook/chef",
     "company": "Tandoor&Thai",
@@ -10276,84 +10406,6 @@ const JOBS_DATA = [
     "description": ""
   },
   {
-    "id": "adzuna-5904773336",
-    "title": "Speech Pathologist",
-    "company": "Better Rehab",
-    "logoInitial": "B",
-    "location": "Perth, WA",
-    "state": "WA",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "253399",
-    "posted": "2026-10-01",
-    "slug": "perth-speech-pathologist-482-visa-sponsorship-available-482-494-sponsorship",
-    "url": "jobs/perth-speech-pathologist-482-visa-sponsorship-available-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5904773336?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5904773334",
-    "title": "Speech Pathologist",
-    "company": "Better Rehab",
-    "logoInitial": "B",
-    "location": "Brisbane, QLD",
-    "state": "QLD",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "253399",
-    "posted": "2026-10-01",
-    "slug": "brisbane-speech-pathologist-482-visa-sponsorship-available-482-494-sponsorship",
-    "url": "jobs/brisbane-speech-pathologist-482-visa-sponsorship-available-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5904773334?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5904773333",
-    "title": "Speech Pathologist",
-    "company": "Better Rehab",
-    "logoInitial": "B",
-    "location": "Melbourne, VIC",
-    "state": "VIC",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "253399",
-    "posted": "2026-10-01",
-    "slug": "melbourne-speech-pathologist-482-visa-sponsorship-available-482-186-sponsorship",
-    "url": "jobs/melbourne-speech-pathologist-482-visa-sponsorship-available-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5904773333?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
     "id": "jooble-1913775257676325605",
     "title": "Assistant Vice President, Transaction Monitoring",
     "company": "MUFG Bank, Ltd.",
@@ -10562,84 +10614,6 @@ const JOBS_DATA = [
     "description": "The Department of Families, Fairness and Housing (DFFH) works hard to create equal opportunities for all Victorians to live a safe, respected and valued life. Our areas of focus are child protection, housing, disability,..."
   },
   {
-    "id": "adzuna-5904360141",
-    "title": "Advanced Child Protection Practitioner",
-    "company": "Victorian Government",
-    "logoInitial": "V",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "272511",
-    "posted": "2026-10-01",
-    "slug": "sydney-advanced-child-protection-practitioner-482-186-sponsorship",
-    "url": "jobs/sydney-advanced-child-protection-practitioner-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5904360141?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5904360122",
-    "title": "Senior Child Protection Practitioner, Mallee Area",
-    "company": "Victorian Government",
-    "logoInitial": "V",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "272511",
-    "posted": "2026-10-01",
-    "slug": "sydney-senior-child-protection-practitioner-mallee-area-482-186-sponsorship",
-    "url": "jobs/sydney-senior-child-protection-practitioner-mallee-area-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5904360122?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5904360058",
-    "title": "Team Manager, Child Protection",
-    "company": "Victorian Government",
-    "logoInitial": "V",
-    "location": "Melbourne, VIC",
-    "state": "VIC",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "272511",
-    "posted": "2026-10-01",
-    "slug": "melbourne-team-manager-child-protection-482-186-sponsorship",
-    "url": "jobs/melbourne-team-manager-child-protection-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5904360058?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
     "id": "adzuna-5904360107",
     "title": "Team Manager, Child Protection",
     "company": "Victorian Government",
@@ -10796,32 +10770,6 @@ const JOBS_DATA = [
     "description": ""
   },
   {
-    "id": "adzuna-5904359937",
-    "title": "Senior Child Protection Practitioner, Brimbank Melton Area",
-    "company": "Victorian Government",
-    "logoInitial": "V",
-    "location": "Melbourne, VIC",
-    "state": "VIC",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "272511",
-    "posted": "2026-10-01",
-    "slug": "melbourne-senior-child-protection-practitioner-brimbank-melton-area-482-186-sponsorship",
-    "url": "jobs/melbourne-senior-child-protection-practitioner-brimbank-melton-area-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5904359937?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
     "id": "adzuna-5904359933",
     "title": "Senior Child Protection Practitioner, Outer Eastern Melbourne Area",
     "company": "Victorian Government",
@@ -10845,58 +10793,6 @@ const JOBS_DATA = [
     "slug": "melbourne-senior-child-protection-practitioner-outer-eastern-melbourne-area-482-186-sponsorship",
     "url": "jobs/melbourne-senior-child-protection-practitioner-outer-eastern-melbourne-area-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5904359933?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5904359838",
-    "title": "Senior Child Protection Practitioner, Wimmera South West Area",
-    "company": "Victorian Government",
-    "logoInitial": "V",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "272511",
-    "posted": "2026-10-01",
-    "slug": "sydney-senior-child-protection-practitioner-wimmera-south-west-area-482-186-sponsorship",
-    "url": "jobs/sydney-senior-child-protection-practitioner-wimmera-south-west-area-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5904359838?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5904359717",
-    "title": "Senior Child Protection Practitioner, Western Melbourne Area",
-    "company": "Victorian Government",
-    "logoInitial": "V",
-    "location": "Melbourne, VIC",
-    "state": "VIC",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "272511",
-    "posted": "2026-10-01",
-    "slug": "melbourne-senior-child-protection-practitioner-western-melbourne-area-482-186-sponsorship",
-    "url": "jobs/melbourne-senior-child-protection-practitioner-western-melbourne-area-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5904359717?utm_medium=api&utm_source=13c876f1",
     "description": ""
   },
   {
@@ -10949,32 +10845,6 @@ const JOBS_DATA = [
     "slug": "sydney-senior-child-protection-practitioner-482-186-sponsorship",
     "url": "jobs/sydney-senior-child-protection-practitioner-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5904359736?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
-    "id": "jooble--3333975422946487295",
-    "title": "Civil Manager",
-    "company": "Invictus People",
-    "logoInitial": "I",
-    "location": "Adelaide, SA",
-    "state": "SA",
-    "category": "engineering",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$200,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "233211",
-    "posted": "2026-09-30",
-    "slug": "adelaide-civil-manager-482-494-sponsorship",
-    "url": "jobs/adelaide-civil-manager-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-3333975422946487295",
     "description": ""
   },
   {
@@ -11602,32 +11472,6 @@ const JOBS_DATA = [
     "description": ""
   },
   {
-    "id": "jooble-6265564579630129658",
-    "title": "Claims Governance & Risk Specialist",
-    "company": "BNB Chain",
-    "logoInitial": "B",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "253399",
-    "posted": "2026-09-29",
-    "slug": "sydney-claims-governance-risk-specialist-482-186-sponsorship",
-    "url": "jobs/sydney-claims-governance-risk-specialist-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/6265564579630129658",
-    "description": ""
-  },
-  {
     "id": "jooble--3801283907477993987",
     "title": "Dispute Resolution Coordinator - 12-month fixed term contract",
     "company": "BNB Chain",
@@ -11885,84 +11729,6 @@ const JOBS_DATA = [
     "slug": "sydney-english-drama-teacher-482-186-sponsorship",
     "url": "jobs/sydney-english-drama-teacher-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5893966177?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
-    "id": "jooble--5721114694026614434",
-    "title": "Analyst, Treasury Settlements",
-    "company": "MUFG Bank, Ltd.",
-    "logoInitial": "M",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-22",
-    "slug": "sydney-analyst-treasury-settlements-482-186-sponsorship",
-    "url": "jobs/sydney-analyst-treasury-settlements-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-5721114694026614434",
-    "description": ""
-  },
-  {
-    "id": "jooble-4791992919476454213",
-    "title": "Manager - Default Management",
-    "company": "ASX Limited",
-    "logoInitial": "A",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-22",
-    "slug": "sydney-manager-default-management-482-186-sponsorship",
-    "url": "jobs/sydney-manager-default-management-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/4791992919476454213",
-    "description": ""
-  },
-  {
-    "id": "jooble-586657431847569396",
-    "title": "Correspondence Governance Manager",
-    "company": "BNB Chain",
-    "logoInitial": "B",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-22",
-    "slug": "sydney-correspondence-governance-manager-482-186-sponsorship",
-    "url": "jobs/sydney-correspondence-governance-manager-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/586657431847569396",
     "description": ""
   },
   {
