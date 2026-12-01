@@ -1873,6 +1873,27 @@ def render_job_page_html(job: dict, slug: str, related_jobs: list[tuple[dict, st
           </div>
         """
 
+        # WhatsApp Channel Callout: prominent join box shown directly under the
+    # job header on EVERY job page (active + expired). Static copy — no
+    # follower counts or other claims. Navy gradient matches the site hero.
+    whatsapp_callout_html = """
+          <!-- WhatsApp Channel: daily visa-sponsorship job alerts -->
+          <div style="background:linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 65%, #004575 100%); border-radius:var(--radius-md); padding:1.25rem 1.5rem; margin-bottom:2rem; overflow-wrap:anywhere; word-break:break-word;">
+            <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem;">
+              <div style="min-width:0;">
+                <p style="font-size:1.05rem; font-weight:700; color:#ffffff; margin:0 0 0.25rem;">
+                  Get new visa-sponsorship jobs every morning on WhatsApp
+                </p>
+                <p style="font-size:0.9rem; color:#cbd5e1; margin:0; line-height:1.5;">
+                  Join the OZ Sponsor Jobs channel — free, leave anytime.
+                </p>
+              </div>
+              <a href="https://whatsapp.com/channel/0029Vb9BIQY4dTnBLzg5PU2V" target="_blank" rel="noopener" style="display:inline-block; background:#25D366; color:#ffffff; font-weight:700; font-size:0.95rem; padding:0.75rem 1.5rem; border-radius:var(--radius-md); text-decoration:none;">
+                Join the Channel &rarr;
+              </a>
+            </div>
+          </div>
+        """
     # Apply Actions Footer: Disabled button if expired, Active link if open
     if is_expired:
         apply_actions_html = f"""
@@ -2181,6 +2202,8 @@ def render_job_page_html(job: dict, slug: str, related_jobs: list[tuple[dict, st
             </div>
           </div>
 
+          {whatsapp_callout_html}
+          
           {sponsorship_callout_html}
 
           <!-- Body Description & High E-E-A-T Article -->
