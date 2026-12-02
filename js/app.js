@@ -6,6 +6,318 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-5985807766",
+    "title": "Enrolled Nurse - Jemalong Forbes (Sponsorship available)",
+    "company": "Catholic Health Care",
+    "logoInitial": "C",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "254415",
+    "posted": "2026-12-02",
+    "slug": "sydney-enrolled-nurse-jemalong-forbes-sponsorship-available-482-186-sponsorship",
+    "url": "jobs/sydney-enrolled-nurse-jemalong-forbes-sponsorship-available-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5985807766?utm_medium=api&utm_source=13c876f1",
+    "description": "Location - Jemalong, Forbes Permanent Full-time position Salary Packaging available Visa Sponsorship & pathways to Permanent Residency options Encouraging experienced ENs to apply NSW pay rates $43.40 to $45.40 per hour ..."
+  },
+  {
+    "id": "adzuna-5985610379",
+    "title": "Speech Pathologist",
+    "company": "Healthcare Professionals Group",
+    "logoInitial": "H",
+    "location": "Cairns, QLD",
+    "state": "QLD",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$90,000 - $120,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-12-02",
+    "slug": "cairns-speech-pathologist-482-494-sponsorship",
+    "url": "jobs/cairns-speech-pathologist-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5985610379?utm_medium=api&utm_source=13c876f1",
+    "description": "Healthcare Professional Group is partnering with an Allied Health organisation that is based in Cairns seeking a Speech Pathologist with a focus on Paediatrics. The clinic prides itself on providing a supportive clinical..."
+  },
+  {
+    "id": "adzuna-5984813983",
+    "title": "Registered Migration Agent",
+    "company": "Samford International Pty Ltd",
+    "logoInitial": "S",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-12-02",
+    "slug": "sydney-registered-migration-agent-482-186-sponsorship",
+    "url": "jobs/sydney-registered-migration-agent-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5984813983?utm_medium=api&utm_source=13c876f1",
+    "description": "SAMFORD INTERNATIONAL PTY LTD - Sydney CBD NSW We are seeking a qualified Registered Migration Agent to join our team in Sydney NSW 2000. This role offers a unique opportunity to provide specialist migration law services..."
+  },
+  {
+    "id": "adzuna-5984800932",
+    "title": "Electrical Estimator x 2 Positions",
+    "company": "Powerstaff",
+    "logoInitial": "P",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "trades",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$120,000 - $160,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "341111",
+    "posted": "2026-12-02",
+    "slug": "sydney-electrical-estimator-x-2-positions-482-186-sponsorship",
+    "url": "jobs/sydney-electrical-estimator-x-2-positions-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5984800932?utm_medium=api&utm_source=13c876f1",
+    "description": "Sacramento, CA & Brentwood, CA Powerstaff is recruiting for experienced Electrical Estimators on behalf of two well-established electrical contractors located in Northern California - Sacramento and Brentwood. These role..."
+  },
+  {
+    "id": "adzuna-5984800332",
+    "title": "Dentist | Woolloongabba",
+    "company": "Gorilla Jobs",
+    "logoInitial": "G",
+    "location": "Brisbane, QLD",
+    "state": "QLD",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$250,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "252312",
+    "posted": "2026-12-02",
+    "slug": "brisbane-dentist-woolloongabba-482-494-sponsorship",
+    "url": "jobs/brisbane-dentist-woolloongabba-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5984800332?utm_medium=api&utm_source=13c876f1",
+    "description": "About the Company Our client runs a growing group of integrated medical centres across Australia, where dental sits beside GPs, pathology, imaging and allied health in the one building. For a dentist, that means a steady..."
+  },
+  {
+    "id": "adzuna-5984800347",
+    "title": "Dentist | Northern Suburbs",
+    "company": "Gorilla Jobs",
+    "logoInitial": "G",
+    "location": "Brisbane, QLD",
+    "state": "QLD",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$250,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "254415",
+    "posted": "2026-12-02",
+    "slug": "brisbane-dentist-northern-suburbs-482-494-sponsorship",
+    "url": "jobs/brisbane-dentist-northern-suburbs-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5984800347?utm_medium=api&utm_source=13c876f1",
+    "description": "About the Company Our client runs a growing group of integrated medical centres across Australia, where dental sits beside GPs, pathology, imaging and allied health in the one building. For a dentist, that means a steady..."
+  },
+  {
+    "id": "adzuna-5984800331",
+    "title": "Dentist | Clayton",
+    "company": "Gorilla Jobs",
+    "logoInitial": "G",
+    "location": "Brisbane, QLD",
+    "state": "QLD",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$250,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "252312",
+    "posted": "2026-12-02",
+    "slug": "brisbane-dentist-clayton-482-494-sponsorship",
+    "url": "jobs/brisbane-dentist-clayton-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5984800331?utm_medium=api&utm_source=13c876f1",
+    "description": "About the Company Our client runs a growing group of integrated medical centres across Australia, where dental sits beside GPs, pathology, imaging and allied health in the one building. For a dentist, that means a steady..."
+  },
+  {
+    "id": "adzuna-5984800336",
+    "title": "Dentist | Western Suburbs",
+    "company": "Gorilla Jobs",
+    "logoInitial": "G",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$250,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "254415",
+    "posted": "2026-12-02",
+    "slug": "melbourne-dentist-western-suburbs-482-186-sponsorship",
+    "url": "jobs/melbourne-dentist-western-suburbs-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5984800336?utm_medium=api&utm_source=13c876f1",
+    "description": "Title Dentist, Caroline Springs VIC: Full-Time, 40% of Billings, Sign-On Bonus About the Company Our client runs a growing group of integrated medical centres across Australia, where dental sits beside GPs, pathology, im..."
+  },
+  {
+    "id": "adzuna-5984703485",
+    "title": "Billing & Metering Solution Architect",
+    "company": "The HR Ally",
+    "logoInitial": "T",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-12-02",
+    "slug": "melbourne-billing-metering-solution-architect-482-186-sponsorship",
+    "url": "jobs/melbourne-billing-metering-solution-architect-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5984703485?utm_medium=api&utm_source=13c876f1",
+    "description": "Location: Melbourne, Australia Employment Type: Full-Time | Permanent Only Australian PR or Citizen We are hiring an experienced Billing & Metering Solution Architect with strong expertise in the Australian Retail Energy..."
+  },
+  {
+    "id": "adzuna-5984374322",
+    "title": "Year 1 Teacher",
+    "company": "HARKE Recruitment",
+    "logoInitial": "H",
+    "location": "Darwin, NT",
+    "state": "NT",
+    "category": "management",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "241411",
+    "posted": "2026-12-01",
+    "slug": "darwin-year-1-teacher-482-494-sponsorship",
+    "url": "jobs/darwin-year-1-teacher-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5984374322?utm_medium=api&utm_source=13c876f1",
+    "description": "Primary Classroom Teachers – Year 1 - Lower Primary | Darwin, NT Full-time, ongoing opportunities | Commencing Term 1, 2027 | $95,551–$137,031  Super  Relocation Support About the School HARKE Recruitment has partnered w..."
+  },
+  {
+    "id": "adzuna-5984361789",
+    "title": "Data & AI Recruitment Consultant - Sydney (Sponsorship Available)",
+    "company": "Sorciety",
+    "logoInitial": "S",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "223112",
+    "posted": "2026-12-01",
+    "slug": "sydney-data-ai-recruitment-consultant-sydney-sponsorship-available-482-186-sponsorship",
+    "url": "jobs/sydney-data-ai-recruitment-consultant-sydney-sponsorship-available-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5984361789?utm_medium=api&utm_source=13c876f1",
+    "description": "Recruiting tech already? Data and AI is where the momentum is. We're working with a specialist technology recruitment agency in Sydney that's expanding its Data & AI practice. Businesses everywhere are investing in data ..."
+  },
+  {
+    "id": "adzuna-5984361819",
+    "title": "Business Support Recruitment Consultant - Perth (Sponsorship Available)",
+    "company": "Sorciety",
+    "logoInitial": "S",
+    "location": "Perth, WA",
+    "state": "WA",
+    "category": "management",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "223112",
+    "posted": "2026-12-01",
+    "slug": "perth-business-support-recruitment-consultant-perth-sponsorship-available-482-494-sponsorship",
+    "url": "jobs/perth-business-support-recruitment-consultant-perth-sponsorship-available-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5984361819?utm_medium=api&utm_source=13c876f1",
+    "description": "Got a year or more of recruitment behind you and ready for your next step, maybe in a new city? Our client is a respected national recruitment agency with a strong reputation across several specialist areas. Their Perth ..."
+  },
+  {
     "id": "adzuna-5983549124",
     "title": "Heavy Diesel Mechanics",
     "company": "Mechanics Recruitment",
@@ -108,6 +420,32 @@ const JOBS_DATA = [
     "url": "jobs/perth-speech-pathologists-australia-wide-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5983397996?utm_medium=api&utm_source=13c876f1",
     "description": "SPEECH PATHOLOGISTS | AUSTRALIA-WIDE New Graduates & Experienced Clinicians Welcome We are partnered with two highly regarded community-based Allied Health providers, seeking Speech Pathologists to join their growing tea..."
+  },
+  {
+    "id": "adzuna-5983264983",
+    "title": "fleet manager",
+    "company": "Dhillon & gill pty ltd",
+    "logoInitial": "D",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$80,000 - $90,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-11-30",
+    "slug": "sydney-fleet-manager-482-186-sponsorship",
+    "url": "jobs/sydney-fleet-manager-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5983264983?utm_medium=api&utm_source=13c876f1",
+    "description": "Dhillon&gill pty ltd Plan fleet capacity and vehicle replacement based on utilisation, operating costs and freight demand. Source vehicles and equipment, negotiate purchase and lease terms with suppliers, and coordinate ..."
   },
   {
     "id": "adzuna-5983259798",
@@ -4372,6 +4710,32 @@ const JOBS_DATA = [
     "url": "jobs/melbourne-physiotherapist-ballina-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5964159637?utm_medium=api&utm_source=13c876f1",
     "description": "Job Description Physiotherapist | Sponsorship & PR Pathway | Regional VIC & NSW Secure your future in Australia with a clear pathway to Permanent Residency. Are you an onshore Physiotherapist looking for a role that offe..."
+  },
+  {
+    "id": "adzuna-5961871661",
+    "title": "Sheet Metal Fabricator",
+    "company": "You Solved",
+    "logoInitial": "Y",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "trades",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$80,000 - $100,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "322313",
+    "posted": "2026-11-12",
+    "slug": "sydney-sheet-metal-fabricator-482-186-sponsorship",
+    "url": "jobs/sydney-sheet-metal-fabricator-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5961871661?utm_medium=api&utm_source=13c876f1",
+    "description": "Introduction Sheet Metal Fabricator – Visa Sponsorship Opportunity (Australia) Are you an experienced Sheet Metal Fabricator looking for an opportunity to work and build your career in Australia? We are currently recruit..."
   },
   {
     "id": "adzuna-5961707717",
