@@ -2056,6 +2056,13 @@ def render_job_page_html(job: dict, slug: str, related_jobs: list[tuple[dict, st
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
   <link rel="alternate icon" href="../favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#002b49">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="OZ Jobs">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="article">
@@ -2566,6 +2573,13 @@ def render_hub_page_html(hub: dict, matching_jobs: list[tuple[dict, str]], hub_t
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
   <link rel="alternate icon" href="../favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#002b49">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="OZ Jobs">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
@@ -2909,6 +2923,13 @@ def render_occupations_index_html(active_jobs: list[tuple[dict, str]]) -> str:
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
   <link rel="alternate icon" href="../favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#002b49">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="OZ Jobs">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
