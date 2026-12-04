@@ -12290,3 +12290,15 @@ function initCookieConsent() {
     declineBtn.addEventListener('click', () => closeBanner('necessary_only'));
   }
 }
+
+/* ===== PWA loader ===== */
+(function () {
+  'use strict';
+  if (window.__visaMigratePwaLoaderQueued) return;
+  window.__visaMigratePwaLoaderQueued = true;
+  if (document.querySelector('script[src$="/js/pwa.js"]')) return;
+  var s = document.createElement('script');
+  s.src = '/js/pwa.js';
+  s.defer = true;
+  (document.head || document.documentElement).appendChild(s);
+})();
