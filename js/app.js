@@ -6,6 +6,58 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-5988350885",
+    "title": "Registered Midwife - Birthing suite",
+    "company": "Healthcare Australia",
+    "logoInitial": "H",
+    "location": "Brisbane, QLD",
+    "state": "QLD",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$87,360 - $116,480 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "254111",
+    "posted": "2026-12-04",
+    "slug": "brisbane-registered-midwife-birthing-suite-482-494-sponsorship",
+    "url": "jobs/brisbane-registered-midwife-birthing-suite-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5988350885?utm_medium=api&utm_source=13c876f1",
+    "description": "Registered Midwife - Brisbane Metro | Permanent Opportunities Registered Midwives - Your next opportunity in Brisbane is waiting!  Your expertise. Their first moments. Make a difference that lasts a lifetime! Competitive..."
+  },
+  {
+    "id": "adzuna-5988174791",
+    "title": "Vocationally Registered GP | Shellharbour",
+    "company": "Gorilla Jobs",
+    "logoInitial": "G",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-12-04",
+    "slug": "sydney-vocationally-registered-gp-shellharbour-482-186-sponsorship",
+    "url": "jobs/sydney-vocationally-registered-gp-shellharbour-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5988174791?utm_medium=api&utm_source=13c876f1",
+    "description": "A well-established, privately owned practice in Shellharbour is seeking a Vocationally Registered GP to join its busy and supportive team. Enjoy flexible hours, strong patient demand, and a welcoming work environment. Wh..."
+  },
+  {
     "id": "adzuna-5988156438",
     "title": "Baker",
     "company": "Casuarina Beach Bakery",
@@ -56,6 +108,32 @@ const JOBS_DATA = [
     "url": "jobs/brisbane-senior-anaesthetist-australia-visa-sponsorship-growth-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5987593547?utm_medium=api&utm_source=13c876f1",
     "description": "ME Medical Recruitment is recruiting Anaesthetic Consultants for full-time positions across Australia. UK/NZ/AU specialists with CCT or eligible for AHPRA registration are welcome to apply. Visa sponsorship and relocatio..."
+  },
+  {
+    "id": "adzuna-5987434316",
+    "title": "Care Manager/Senior Registered Nurse – Forbes NSW",
+    "company": "Catholic Health Care",
+    "logoInitial": "C",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "254415",
+    "posted": "2026-12-03",
+    "slug": "sydney-care-managersenior-registered-nurse-forbes-nsw-482-186-sponsorship",
+    "url": "jobs/sydney-care-managersenior-registered-nurse-forbes-nsw-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5987434316?utm_medium=api&utm_source=13c876f1",
+    "description": "Position: Care Manager / Senior Registered Nurse Employer: Catholic Healthcare Limited Location: Jemalong Residential Village, Forbes NSW 2871 Salary: $65.20 – $69.30 per hour  superannuation (about $128,800 – $137,000 p..."
   },
   {
     "id": "jooble--2252308131175869429",
