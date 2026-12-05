@@ -6,6 +6,58 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-5990452282",
+    "title": "Orthodontist",
+    "company": "Zest Business Group",
+    "logoInitial": "Z",
+    "location": "Gold Coast, QLD",
+    "state": "QLD",
+    "category": "management",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-12-05",
+    "slug": "gold-coast-orthodontist-482-494-sponsorship",
+    "url": "jobs/gold-coast-orthodontist-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5990452282?utm_medium=api&utm_source=13c876f1",
+    "description": "Specialist Orthodontist Jobs in Gold Coast, Queensland, Australia. Established patient base, excellent earning potential, clinical autonomy and future equity opportunity. Visa sponsorship and relocation support available..."
+  },
+  {
+    "id": "adzuna-5989689578",
+    "title": "Speech Pathologist | Relocation & VISA Support Available",
+    "company": "National 360",
+    "logoInitial": "N",
+    "location": "Cairns, QLD",
+    "state": "QLD",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$83,200 - $103,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-12-05",
+    "slug": "cairns-speech-pathologist-relocation-visa-support-available-482-494-sponsorship",
+    "url": "jobs/cairns-speech-pathologist-relocation-visa-support-available-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5989689578?utm_medium=api&utm_source=13c876f1",
+    "description": "Looking for a fresh start in 2027? National 360 welcomes Speech Pathologist to join our Cairns team, with relocation support available! Whether you're an Australian / New Zealander Speech Pathologist looking for a change..."
+  },
+  {
     "id": "adzuna-5989688802",
     "title": "VR GP | $150K-$250K | Sign-On Bonus | Income Guarantee | DPA | Smithfield, SA",
     "company": "Gorilla Jobs",
@@ -30,6 +82,32 @@ const JOBS_DATA = [
     "url": "jobs/adelaide-vr-gp-150k-250k-sign-on-bonus-income-guarantee-dpa-smithfield-sa-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5989688802?utm_medium=api&utm_source=13c876f1",
     "description": "About the Company Our client is an AGPAL accredited general practice in Adelaide's northern suburbs, approximately 35 minutes from the Adelaide CBD. This purpose-built medical centre provides a wide variety of services i..."
+  },
+  {
+    "id": "adzuna-5989688784",
+    "title": "VR GP | % of Billings or Salary | DPA Visa Sponsorship | Ardeer, VIC",
+    "company": "Gorilla Jobs",
+    "logoInitial": "G",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-12-05",
+    "slug": "melbourne-vr-gp-of-billings-or-salary-dpa-visa-sponsorship-ardeer-vic-482-186-sponsorship",
+    "url": "jobs/melbourne-vr-gp-of-billings-or-salary-dpa-visa-sponsorship-ardeer-vic-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5989688784?utm_medium=api&utm_source=13c876f1",
+    "description": "About the Company Our client is a well-established community health organisation providing integrated, multidisciplinary health and wellbeing services across six campuses in Melbourne's west. Their GP practice is well kn..."
   },
   {
     "id": "adzuna-5989626229",
@@ -82,6 +160,32 @@ const JOBS_DATA = [
     "url": "jobs/sydney-materials-science-expert-482-186-sponsorship.html",
     "apply_url": "https://jooble.org/jdp/1075862286376546461",
     "description": " Materials scientists and engineers with strong Python skills create, solve, review and validate computational materials problems for an AI training project. A typical task means building an atomic or material model, set..."
+  },
+  {
+    "id": "adzuna-5989374121",
+    "title": "Contracts Administrator",
+    "company": "Whittens",
+    "logoInitial": "W",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-12-04",
+    "slug": "sydney-contracts-administrator-482-186-sponsorship",
+    "url": "jobs/sydney-contracts-administrator-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5989374121?utm_medium=api&utm_source=13c876f1",
+    "description": "With over 25 years of experience across Western Australia, New South Wales and Queensland, Whittens is a family-owned national Australian civil construction contractor. We deliver both large-scale and technically complex..."
   },
   {
     "id": "adzuna-5988350885",
