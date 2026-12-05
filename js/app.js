@@ -6,6 +6,188 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-5991318786",
+    "title": "HR Manager (Bilingual in Chinese & English)",
+    "company": "Sunnycare Group",
+    "logoInitial": "S",
+    "location": "Brisbane, QLD",
+    "state": "QLD",
+    "category": "management",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$120,000 - $140,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-12-06",
+    "slug": "brisbane-hr-manager-bilingual-in-chinese-english-482-494-sponsorship",
+    "url": "jobs/brisbane-hr-manager-bilingual-in-chinese-english-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5991318786?utm_medium=api&utm_source=13c876f1",
+    "description": "About Sunnycare Sunnycare Group is a fast-growing and diversified organisation operating across Residential Aged Care, Home Care, NDIS and workforce services, with operations across multiple locations and business divisi..."
+  },
+  {
+    "id": "adzuna-5991155709",
+    "title": "Backend Engineer – Node.js / NestJS",
+    "company": "The HR Ally",
+    "logoInitial": "T",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "technology",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "261313",
+    "posted": "2026-12-06",
+    "slug": "sydney-backend-engineer-nodejs-nestjs-482-186-sponsorship",
+    "url": "jobs/sydney-backend-engineer-nodejs-nestjs-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5991155709?utm_medium=api&utm_source=13c876f1",
+    "description": "Location: Sydney, Australia We are seeking an experienced Backend Engineer with strong expertise in Node.js, NestJS and TypeScript to develop scalable, secure and high-performance backend applications. Required Skills: N..."
+  },
+  {
+    "id": "adzuna-5990921976",
+    "title": "Senior Specialist Mine Engineering Full Time",
+    "company": "AngloGold Ashanti plc",
+    "logoInitial": "A",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-12-05",
+    "slug": "sydney-senior-specialist-mine-engineering-full-time-482-186-sponsorship",
+    "url": "jobs/sydney-senior-specialist-mine-engineering-full-time-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5990921976?utm_medium=api&utm_source=13c876f1",
+    "description": "Senior Specialist Mine Engineering Full Time 1d ago , from Gold Industry Group Careers At AGA, we value diverse perspectives. If you're ready to take on challenges and make an impact, we'd love to hear from you - even if..."
+  },
+  {
+    "id": "jooble-5531901451773799026",
+    "title": "Architect",
+    "company": "micro1",
+    "logoInitial": "M",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "engineering",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$59,280 - $98,800 AUD",
+    "type": "Temporary",
+    "verifiedSponsor": false,
+    "anzsco": "232111",
+    "posted": "2026-12-05",
+    "slug": "sydney-architect-482-186-sponsorship",
+    "url": "jobs/sydney-architect-482-186-sponsorship.html",
+    "apply_url": "https://jooble.org/jdp/5531901451773799026",
+    "description": " Architects with a degree and strong hands-on Revit and BIM experience review AI-generated architectural content for a customer's AI training project. They check Revit workflows, drawings, models, details and constructio..."
+  },
+  {
+    "id": "jooble--2589961546079964617",
+    "title": "Social Media Specialist",
+    "company": "Buildkite",
+    "logoInitial": "B",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$120,000 - $136,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-12-05",
+    "slug": "sydney-social-media-specialist-482-186-sponsorship",
+    "url": "jobs/sydney-social-media-specialist-482-186-sponsorship.html",
+    "apply_url": "https://jooble.org/jdp/-2589961546079964617",
+    "description": " About Buildkite \r\n Buildkite's CI platform is trusted by the world's leading engineering teams, helping ship software used by more than 1 billion people every day. Companies including Canva, Meta, Mistral AI, and NVIDIA..."
+  },
+  {
+    "id": "jooble-2793744513526814693",
+    "title": "Director of Developer Marketing",
+    "company": "Buildkite",
+    "logoInitial": "B",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$195,000 - $230,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "225113",
+    "posted": "2026-12-05",
+    "slug": "sydney-director-of-developer-marketing-482-186-sponsorship",
+    "url": "jobs/sydney-director-of-developer-marketing-482-186-sponsorship.html",
+    "apply_url": "https://jooble.org/jdp/2793744513526814693",
+    "description": " About Buildkite \r\n Buildkite's CI platform is trusted by the world's leading engineering teams, helping ship software used by more than 1 billion people every day. Companies including Canva, Meta, Mistral AI, and NVIDIA..."
+  },
+  {
+    "id": "jooble--2062558591399821400",
+    "title": "Customer Marketing Manager",
+    "company": "Buildkite",
+    "logoInitial": "B",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$150,000 - $170,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "131112",
+    "posted": "2026-12-05",
+    "slug": "sydney-customer-marketing-manager-482-186-sponsorship",
+    "url": "jobs/sydney-customer-marketing-manager-482-186-sponsorship.html",
+    "apply_url": "https://jooble.org/jdp/-2062558591399821400",
+    "description": " About Buildkite \r\n Buildkite's CI platform is trusted by the world's leading engineering teams, helping ship software used by more than 1 billion people every day. Companies including Canva, Meta, Mistral AI, and NVIDIA..."
+  },
+  {
     "id": "adzuna-5990452282",
     "title": "Orthodontist",
     "company": "Zest Business Group",
@@ -10588,84 +10770,6 @@ const JOBS_DATA = [
     "description": ""
   },
   {
-    "id": "adzuna-5913469135",
-    "title": "Midwife | Relocate to Coastal Melbourne",
-    "company": "The Hassett Group",
-    "logoInitial": "T",
-    "location": "Melbourne, VIC",
-    "state": "VIC",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254111",
-    "posted": "2026-10-06",
-    "slug": "melbourne-midwife-relocate-to-coastal-melbourne-482-sponsorship-pr-pathway-482-186-sponsorship",
-    "url": "jobs/melbourne-midwife-relocate-to-coastal-melbourne-482-sponsorship-pr-pathway-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5913469135?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5913210320",
-    "title": "Registered Nurse |Esperance | Accommodation Relocation Support",
-    "company": "Juniper",
-    "logoInitial": "J",
-    "location": "Perth, WA",
-    "state": "WA",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254415",
-    "posted": "2026-10-06",
-    "slug": "perth-registered-nurse-esperance-accommodation-relocation-support-482-494-sponsorship",
-    "url": "jobs/perth-registered-nurse-esperance-accommodation-relocation-support-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5913210320?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5913083508",
-    "title": "NON VR General Practitioner - MM4 and DPA in City",
-    "company": "ME Medical Recruitment",
-    "logoInitial": "M",
-    "location": "Canberra, ACT",
-    "state": "ACT",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "253111",
-    "posted": "2026-10-06",
-    "slug": "canberra-non-vr-general-practitioner-mm4-and-dpa-in-city-482-186-sponsorship",
-    "url": "jobs/canberra-non-vr-general-practitioner-mm4-and-dpa-in-city-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5913083508?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
     "id": "jooble-3070020416186341771",
     "title": "Sr. Application Engineer, Virtual Power Plants - Residential Energy",
     "company": "Tesla",
@@ -10926,32 +11030,6 @@ const JOBS_DATA = [
     "description": ""
   },
   {
-    "id": "adzuna-5904687907",
-    "title": "Dubbo Case Worker - Fixed Term",
-    "company": "Westhaven",
-    "logoInitial": "W",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-10-01",
-    "slug": "sydney-dubbo-case-worker-fixed-term-482-186-sponsorship",
-    "url": "jobs/sydney-dubbo-case-worker-fixed-term-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5904687907?se=VDNJ-nXB8RG6ObUVOas6lg&utm_medium=api&utm_source=13c876f1&v=2D8E39EE162C1619DEDA697AE9CF077D9D7710A0",
-    "description": ""
-  },
-  {
     "id": "adzuna-5904687649",
     "title": "Payroll Intern",
     "company": "TFE Hotels",
@@ -10975,32 +11053,6 @@ const JOBS_DATA = [
     "slug": "sydney-payroll-intern-482-186-sponsorship",
     "url": "jobs/sydney-payroll-intern-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/land/ad/5904687649?se=MpL3UUXD8RGKlPimNLdoEw&utm_medium=api&utm_source=13c876f1&v=A42C77A8F177EECB2464C55C976299242E8DF558",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5904687359",
-    "title": "Assistant Shop Manager - Camberwell",
-    "company": "Scope Australia",
-    "logoInitial": "S",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-10-01",
-    "slug": "sydney-assistant-shop-manager-camberwell-482-186-sponsorship",
-    "url": "jobs/sydney-assistant-shop-manager-camberwell-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5904687359?se=KPUT-XXB8RG-V75y7ZstFQ&utm_medium=api&utm_source=13c876f1&v=8C9AA0C5D2DCD9CDF7AB24D6733AF1FF2DF3434F",
     "description": ""
   },
   {
@@ -11290,32 +11342,6 @@ const JOBS_DATA = [
     "description": ""
   },
   {
-    "id": "adzuna-5903353263",
-    "title": "Complex Claims Examiner, Business Package",
-    "company": "AIG Insurance",
-    "logoInitial": "A",
-    "location": "Melbourne, VIC",
-    "state": "VIC",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-30",
-    "slug": "melbourne-complex-claims-examiner-business-package-482-186-sponsorship",
-    "url": "jobs/melbourne-complex-claims-examiner-business-package-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5903353263?se=Sjc1-3XB8RG6ObUVOas6lg&utm_medium=api&utm_source=13c876f1&v=9428E33E5FE979D2937AF2849C9C3ECB822010C8",
-    "description": ""
-  },
-  {
     "id": "adzuna-5903344713",
     "title": "O&G Consultant - Regional NSW",
     "company": "Mediix",
@@ -11443,32 +11469,6 @@ const JOBS_DATA = [
     "slug": "adelaide-one-advisory-482-494-sponsorship",
     "url": "jobs/adelaide-one-advisory-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/land/ad/5903344051?se=YrZYQkXD8RGYlKz4wh8B5A&utm_medium=api&utm_source=13c876f1&v=824C0A740A1D2A7FF9E6FF495CF3CD2A48A5BA35",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5903342767",
-    "title": "Senior Recruitment Consultant",
-    "company": "Red Earth Recruitment",
-    "logoInitial": "R",
-    "location": "Brisbane, QLD",
-    "state": "QLD",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "223112",
-    "posted": "2026-09-30",
-    "slug": "brisbane-senior-recruitment-consultant-482-494-sponsorship",
-    "url": "jobs/brisbane-senior-recruitment-consultant-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5903342767?se=Ns--AXbB8RG-V75y7ZstFQ&utm_medium=api&utm_source=13c876f1&v=E9F49418443341CCC6DBF7057DFE60A433414841",
     "description": ""
   },
   {
@@ -11628,32 +11628,6 @@ const JOBS_DATA = [
     "description": ""
   },
   {
-    "id": "adzuna-5900303441",
-    "title": "Registered Nurse - Maclean",
-    "company": "Whiddon",
-    "logoInitial": "W",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254415",
-    "posted": "2026-09-27",
-    "slug": "sydney-registered-nurse-maclean-482-186-sponsorship",
-    "url": "jobs/sydney-registered-nurse-maclean-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5900303441?se=VDNJ-nXB8RG6ObUVOas6lg&utm_medium=api&utm_source=13c876f1&v=D9F23CCC7A5989C0A96B124184015DC569EC5ECE",
-    "description": ""
-  },
-  {
     "id": "adzuna-5900303172",
     "title": "Senior Engineer – Power Systems Integration",
     "company": "Caterpillar Inc.",
@@ -11758,32 +11732,6 @@ const JOBS_DATA = [
     "description": ""
   },
   {
-    "id": "adzuna-5887150593",
-    "title": "Corporate After Hours Consultant",
-    "company": "Flight Centre Travel Group",
-    "logoInitial": "F",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-17",
-    "slug": "sydney-corporate-after-hours-consultant-482-186-sponsorship",
-    "url": "jobs/sydney-corporate-after-hours-consultant-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5887150593?se=VDNJ-nXB8RG6ObUVOas6lg&utm_medium=api&utm_source=13c876f1&v=527989DAD4A452468B73BFBBAFF544B27AF9EC19",
-    "description": ""
-  },
-  {
     "id": "adzuna-5887140715",
     "title": "Emergency Medicine Registrar",
     "company": "ME Medical Recruitment",
@@ -11833,84 +11781,6 @@ const JOBS_DATA = [
     "slug": "sydney-enrolled-nurse-482-186-sponsorship",
     "url": "jobs/sydney-enrolled-nurse-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5887139019?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5887136141",
-    "title": "Travel Operations Specialist - Content",
-    "company": "Flight Centre Travel Group",
-    "logoInitial": "F",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "253399",
-    "posted": "2026-09-17",
-    "slug": "sydney-travel-operations-specialist-content-482-186-sponsorship",
-    "url": "jobs/sydney-travel-operations-specialist-content-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5887136141?se=VDNJ-nXB8RG6ObUVOas6lg&utm_medium=api&utm_source=13c876f1&v=0E80BB9DABAE3F416496F2EE3AB50079C2D6E8AF",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5887133926",
-    "title": "Home Care Worker - Sunnybank QLD",
-    "company": "My Guardian",
-    "logoInitial": "M",
-    "location": "Brisbane, QLD",
-    "state": "QLD",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "423111",
-    "posted": "2026-09-17",
-    "slug": "brisbane-home-care-worker-sunnybank-qld-482-494-sponsorship",
-    "url": "jobs/brisbane-home-care-worker-sunnybank-qld-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5887133926?se=VDNJ-nXB8RG6ObUVOas6lg&utm_medium=api&utm_source=13c876f1&v=87BB9EAF17A5B84204B80CA38A4E43069844229B",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5884626470",
-    "title": "Product Support Operations Representative",
-    "company": "Caterpillar Inc.",
-    "logoInitial": "C",
-    "location": "Perth, WA",
-    "state": "WA",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-15",
-    "slug": "perth-product-support-operations-representative-482-494-sponsorship",
-    "url": "jobs/perth-product-support-operations-representative-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5884626470?se=VDNJ-nXB8RG6ObUVOas6lg&utm_medium=api&utm_source=13c876f1&v=05C46910F744160BC88EB792E794633FE4162D73",
     "description": ""
   }
 ];
