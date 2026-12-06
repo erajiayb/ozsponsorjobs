@@ -5128,6 +5128,32 @@ const JOBS_DATA = [
     "description": "Lower Primary Teacher | Darwin, NT Full-time, ongoing opportunities | Commencing Term 1, 2027 | $95,551–$137,031  Super  Relocation Support About the School HARKE Recruitment has partnered with a well-established indepen..."
   },
   {
+    "id": "adzuna-5968532990",
+    "title": "Physiotherapist",
+    "company": "Juniper",
+    "logoInitial": "J",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "252511",
+    "posted": "2026-11-17",
+    "slug": "sydney-physiotherapist-482-186-sponsorship",
+    "url": "jobs/sydney-physiotherapist-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5968532990?utm_medium=api&utm_source=13c876f1",
+    "description": "About Juniper: At Juniper, Best Care and Services is at the heart of everything we do. It’s about putting people first, recognising individuality, supporting safety and wellbeing, building meaningful connections and deli..."
+  },
+  {
     "id": "adzuna-5967976865",
     "title": "Psychologist - Australia",
     "company": "Worldwise Talent",
