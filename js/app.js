@@ -6,6 +6,32 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-5992473937",
+    "title": "Pharmacy Intern",
+    "company": "Direct Chemist Outlet",
+    "logoInitial": "D",
+    "location": "Brisbane, QLD",
+    "state": "QLD",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "251513",
+    "posted": "2026-12-07",
+    "slug": "brisbane-pharmacy-intern-482-494-sponsorship",
+    "url": "jobs/brisbane-pharmacy-intern-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5992473937?utm_medium=api&utm_source=13c876f1",
+    "description": "2027 Intern Pharmacist – Emerald | 12 Months Accommodation  Scholarship Emerald Pharmacy Services | Emerald, QLD Graduating pharmacy in 2026? We’re looking for an Intern Pharmacist to join our Emerald team in 2027. You’l..."
+  },
+  {
     "id": "adzuna-5991318786",
     "title": "HR Manager (Bilingual in Chinese & English)",
     "company": "Sunnycare Group",
@@ -394,6 +420,32 @@ const JOBS_DATA = [
     "url": "jobs/brisbane-registered-midwife-birthing-suite-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5988350885?utm_medium=api&utm_source=13c876f1",
     "description": "Registered Midwife - Brisbane Metro | Permanent Opportunities Registered Midwives - Your next opportunity in Brisbane is waiting!  Your expertise. Their first moments. Make a difference that lasts a lifetime! Competitive..."
+  },
+  {
+    "id": "adzuna-5988276979",
+    "title": "Aged Care Open Day | Registered Nurses, Nursing Assistants & Housekeeping | Cleveland",
+    "company": "Estia Health",
+    "logoInitial": "E",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "254415",
+    "posted": "2026-12-04",
+    "slug": "sydney-aged-care-open-day-registered-nurses-nursing-assistants-housekeeping-cleveland-482-186-sponsorship",
+    "url": "jobs/sydney-aged-care-open-day-registered-nurses-nursing-assistants-housekeeping-cleveland-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5988276979?utm_medium=api&utm_source=13c876f1",
+    "description": "At Estia Health, we’re more than just a workplace: we’re a community dedicated to enriching lives and making a difference. If you’re passionate about aged care and want to be part of something meaningful, then we want to..."
   },
   {
     "id": "adzuna-5988174791",
@@ -5024,6 +5076,32 @@ const JOBS_DATA = [
     "description": "Job title: MSK Physiotherapist - Visa Sponsorship/Relocation Assist - Regional NSW Working Hours: FT 38 hours/week Salary: Up to $100K per annum plus super  travel allowance  relocation assistance Location: Regional SA R..."
   },
   {
+    "id": "adzuna-5978985334",
+    "title": "Advanced Child Protection Practitioner, After Hours Service",
+    "company": "Victorian Government",
+    "logoInitial": "V",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "272511",
+    "posted": "2026-11-26",
+    "slug": "sydney-advanced-child-protection-practitioner-after-hours-service-482-186-sponsorship",
+    "url": "jobs/sydney-advanced-child-protection-practitioner-after-hours-service-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5978985334?utm_medium=api&utm_source=13c876f1",
+    "description": "The Department of Families, Fairness and Housing are seeking dedicated and qualified professionals to join their Child Protection After Hours Program as Advanced (CPP4 level) Practitioners. If you are passionate about ma..."
+  },
+  {
     "id": "adzuna-5978119128",
     "title": "HVAC Chiller Technician - Australia",
     "company": "You Solved",
@@ -5414,6 +5492,32 @@ const JOBS_DATA = [
     "description": "Job Description Physiotherapist | Sponsorship & PR Pathway | Regional VIC & NSW Secure your future in Australia with a clear pathway to Permanent Residency. Are you an onshore Physiotherapist looking for a role that offe..."
   },
   {
+    "id": "adzuna-5961935139",
+    "title": "Duty Manager, $80KS, Pub Gaming Leader, Sponsorship, Canberra",
+    "company": "Placed Recruitment",
+    "logoInitial": "P",
+    "location": "Canberra, ACT",
+    "state": "ACT",
+    "category": "hospitality",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$80,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "141111",
+    "posted": "2026-11-12",
+    "slug": "canberra-duty-manager-80ks-pub-gaming-leader-sponsorship-canberra-482-186-sponsorship",
+    "url": "jobs/canberra-duty-manager-80ks-pub-gaming-leader-sponsorship-canberra-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5961935139?utm_medium=api&utm_source=13c876f1",
+    "description": "About the Opportunity An established, family-owned hospitality group is seeking experienced Duty Managers who have already worked extensively in pub gaming environments for high-performing venues within the broader Canbe..."
+  },
+  {
     "id": "adzuna-5961871661",
     "title": "Sheet Metal Fabricator",
     "company": "You Solved",
@@ -5490,6 +5594,32 @@ const JOBS_DATA = [
     "url": "jobs/darwin-registered-nurses-enrolled-nurses-aged-care-nt-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5961423434?utm_medium=api&utm_source=13c876f1",
     "description": "10th November, 2026 NHR Staffing Group is seeking experienced Registered Nurses and Enrolled Nurses for flexible casual agency opportunities across aged care services in the Northern Territory. Roles Registered Nurses (R..."
+  },
+  {
+    "id": "adzuna-5961423431",
+    "title": "Project Manager - Powerlines",
+    "company": "RSGx",
+    "logoInitial": "R",
+    "location": "Perth, WA",
+    "state": "WA",
+    "category": "management",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-11-11",
+    "slug": "perth-project-manager-powerlines-482-494-sponsorship",
+    "url": "jobs/perth-project-manager-powerlines-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5961423431?utm_medium=api&utm_source=13c876f1",
+    "description": "09th November, 2026 Who We Are: RSGx is a provider of innovative, multidisciplinary and integrated mechanical and electrical solutions in the transport infrastructure, oil and gas, resource and minerals, renewables, tran..."
   },
   {
     "id": "adzuna-5960519309",
@@ -6608,6 +6738,32 @@ const JOBS_DATA = [
     "url": "jobs/melbourne-consultant-psychiatrist-forensic-mental-health-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5939292483?utm_medium=api&utm_source=13c876f1",
     "description": "Consultant Psychiatrist | Forensic Mental Health Melbourne, Victoria Shape the future of forensic psychiatry through rewarding clinical practice, leadership and service development. Employer visa sponsorship available — ..."
+  },
+  {
+    "id": "adzuna-5938962530",
+    "title": "Registered Nurse/Midwife",
+    "company": "Bairnsdale Regional Health Service",
+    "logoInitial": "B",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$86,580 - $107,510 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "254111",
+    "posted": "2026-10-23",
+    "slug": "sydney-registered-nursemidwife-482-186-sponsorship",
+    "url": "jobs/sydney-registered-nursemidwife-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5938962530?utm_medium=api&utm_source=13c876f1",
+    "description": "Calling Dual Registered Nurse/Midwives - Create Your New Life in Beautiful East Gippsland Exciting Relocation opportunity Choose a contract that fits your lifestyle Generous Relocation Benefits Package Ready for a career..."
   },
   {
     "id": "adzuna-5938637651",
@@ -10640,58 +10796,6 @@ const JOBS_DATA = [
     "description": ""
   },
   {
-    "id": "adzuna-5917261819",
-    "title": "Remote Community Store & Takeaway Positions",
-    "company": "North West Recruitment",
-    "logoInitial": "N",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-10-08",
-    "slug": "sydney-remote-community-store-takeaway-positions-482-186-sponsorship",
-    "url": "jobs/sydney-remote-community-store-takeaway-positions-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5917261819?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5917192176",
-    "title": "Electrical Project Manager - Commercial Projects",
-    "company": "Powerstaff",
-    "logoInitial": "P",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "trades",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$120,000 - $160,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "341111",
-    "posted": "2026-10-08",
-    "slug": "sydney-electrical-project-manager-commercial-projects-482-186-sponsorship",
-    "url": "jobs/sydney-electrical-project-manager-commercial-projects-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5917192176?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
     "id": "adzuna-5916804533",
     "title": "Physiotherapist",
     "company": "Mediix",
@@ -10741,58 +10845,6 @@ const JOBS_DATA = [
     "slug": "adelaide-physiotherapist-full-time-sponsorship-regional-sa-482-494-sponsorship",
     "url": "jobs/adelaide-physiotherapist-full-time-sponsorship-regional-sa-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5916804534?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5914924939",
-    "title": "Remote Community Store & Takeaway Positions",
-    "company": "North West Recruitment",
-    "logoInitial": "N",
-    "location": "Perth, WA",
-    "state": "WA",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-10-07",
-    "slug": "perth-remote-community-store-takeaway-positions-482-494-sponsorship",
-    "url": "jobs/perth-remote-community-store-takeaway-positions-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5914924939?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5913903645",
-    "title": "Secondary Teachers | All Subject Areas | Permanent & Fixed-Term | Queensland",
-    "company": "Killeen Education Recruitment",
-    "logoInitial": "K",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$86,000 - $130,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "241411",
-    "posted": "2026-10-07",
-    "slug": "sydney-secondary-teachers-all-subject-areas-permanent-fixed-term-queensland-482-186-sponsorship",
-    "url": "jobs/sydney-secondary-teachers-all-subject-areas-permanent-fixed-term-queensland-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5913903645?utm_medium=api&utm_source=13c876f1",
     "description": ""
   },
   {
@@ -11028,32 +11080,6 @@ const JOBS_DATA = [
     "url": "jobs/gold-coast-associate-lecturer-level-a-nursing-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5909305100?utm_medium=api&utm_source=13c876f1",
     "description": "Company Description Every institution values excellence. What matters most is why. Griffith was created to be a different type of university. You’ll find we’re about leading research, academic excellence, and the transfo..."
-  },
-  {
-    "id": "jooble-5523778012256094839",
-    "title": "Marketing Manager",
-    "company": "Penumbra",
-    "logoInitial": "P",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "131112",
-    "posted": "2026-10-03",
-    "slug": "sydney-marketing-manager-482-186-sponsorship",
-    "url": "jobs/sydney-marketing-manager-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/5523778012256094839",
-    "description": ""
   },
   {
     "id": "adzuna-5904687649",
@@ -11391,84 +11417,6 @@ const JOBS_DATA = [
     "slug": "sydney-og-consultant-regional-nsw-482-186-sponsorship",
     "url": "jobs/sydney-og-consultant-regional-nsw-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/land/ad/5903344713?se=YrZYQkXD8RGYlKz4wh8B5A&utm_medium=api&utm_source=13c876f1&v=C325493F1ECDFA8169B51931ED865E4A4F1C48D3",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5903344550",
-    "title": "FY27 TEST Vacationer - Perth - Consulting",
-    "company": "PwC Australia",
-    "logoInitial": "P",
-    "location": "Perth, WA",
-    "state": "WA",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-30",
-    "slug": "perth-fy27-test-vacationer-perth-consulting-482-494-sponsorship",
-    "url": "jobs/perth-fy27-test-vacationer-perth-consulting-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5903344550?se=ZjrrP3nC8RG_dfJx5Ytquw&utm_medium=api&utm_source=13c876f1&v=11DC68D8B558248536AE0F28CE3DC0B99E1CEE31",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5903344458",
-    "title": "FY27 TEST Trainee - Melbourne - Deals",
-    "company": "PwC Australia",
-    "logoInitial": "P",
-    "location": "Melbourne, VIC",
-    "state": "VIC",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-30",
-    "slug": "melbourne-fy27-test-trainee-melbourne-deals-482-186-sponsorship",
-    "url": "jobs/melbourne-fy27-test-trainee-melbourne-deals-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5903344458?se=ZjrrP3nC8RG_dfJx5Ytquw&utm_medium=api&utm_source=13c876f1&v=3C25E34BA50EDDF54ED14CD9836CBA1DE6434311",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5903344184",
-    "title": "FY27 TEST Trainee - Perth - Consulting",
-    "company": "PwC Australia",
-    "logoInitial": "P",
-    "location": "Perth, WA",
-    "state": "WA",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-30",
-    "slug": "perth-fy27-test-trainee-perth-consulting-482-494-sponsorship",
-    "url": "jobs/perth-fy27-test-trainee-perth-consulting-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5903344184?se=ZjrrP3nC8RG_dfJx5Ytquw&utm_medium=api&utm_source=13c876f1&v=D200C58EC5E65AE9272B99F3A71A266B165A9BD3",
     "description": ""
   },
   {
