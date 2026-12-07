@@ -32,6 +32,32 @@ const JOBS_DATA = [
     "description": "2027 Intern Pharmacist – Emerald | 12 Months Accommodation  Scholarship Emerald Pharmacy Services | Emerald, QLD Graduating pharmacy in 2026? We’re looking for an Intern Pharmacist to join our Emerald team in 2027. You’l..."
   },
   {
+    "id": "adzuna-5992173772",
+    "title": "Senior Specialist Mine Engineering",
+    "company": "AngloGold Ashanti Australia Limited",
+    "logoInitial": "A",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-12-06",
+    "slug": "sydney-senior-specialist-mine-engineering-482-186-sponsorship",
+    "url": "jobs/sydney-senior-specialist-mine-engineering-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5992173772?utm_medium=api&utm_source=13c876f1",
+    "description": "The Opportunity At AGA, we value diverse perspectives. If you’re ready to take on challenges and make an impact, we’d love to hear from you – even if you don’t meet every requirement still apply and let’s start the conve..."
+  },
+  {
     "id": "adzuna-5991318786",
     "title": "HR Manager (Bilingual in Chinese & English)",
     "company": "Sunnycare Group",
