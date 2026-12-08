@@ -1653,7 +1653,6 @@ def build_rich_article_content(job: dict, location_breadcrumb_url: str) -> tuple
             "@type": "Organization",
             "name": company,
 
-            "logo": f"{SITE_DOMAIN}/assets/logo.png"
         },
         "jobLocation": {
             "@type": "Place",
@@ -1677,7 +1676,7 @@ def build_rich_article_content(job: dict, location_breadcrumb_url: str) -> tuple
             }
         },
         "occupationalCategory": occ["anzsco"],
-        "directApply": not is_expired
+        "directApply": False
     }
 
     # Schema 2: Article Schema (Google Search Index)
