@@ -6,6 +6,58 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "jooble--2287620778124460918",
+    "title": "Sr. EHS Specialist, Commercial Energy, AU&NZ",
+    "company": "Tesla",
+    "logoInitial": "T",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-12-08",
+    "slug": "sydney-sr-ehs-specialist-commercial-energy-aunz-482-186-sponsorship",
+    "url": "jobs/sydney-sr-ehs-specialist-commercial-energy-aunz-482-186-sponsorship.html",
+    "apply_url": "https://jooble.org/jdp/-2287620778124460918",
+    "description": " What To Expect \r\n The Environmental, Health, and Safety (EHS) Specialist, Commercial Energy drives EHS process excellence, ensures regulatory compliance, and minimizes risks across Commercial, Industrial, and Utility En..."
+  },
+  {
+    "id": "adzuna-5993457223",
+    "title": "Diagnostic Radiographer - Permanent Full-Time or Part-Time - Bundaberg, QLD",
+    "company": "MediRecruit",
+    "logoInitial": "M",
+    "location": "Brisbane, QLD",
+    "state": "QLD",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$90,000 - $110,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "251211",
+    "posted": "2026-12-08",
+    "slug": "brisbane-diagnostic-radiographer-permanent-full-time-or-part-time-bundaberg-qld-482-494-sponsorship",
+    "url": "jobs/brisbane-diagnostic-radiographer-permanent-full-time-or-part-time-bundaberg-qld-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5993457223?utm_medium=api&utm_source=13c876f1",
+    "description": "About the Role We are seeking a Diagnostic Radiographer to join our client's growing medical imaging team in Bundaberg, QLD. Our client is a modern, radiologist-owned imaging practice that puts patient care ahead of numb..."
+  },
+  {
     "id": "adzuna-5992473937",
     "title": "Pharmacy Intern",
     "company": "Direct Chemist Outlet",
@@ -10614,58 +10666,6 @@ const JOBS_DATA = [
     "description": "Glazier Installer – Glass Shower Screens, Mirrors & Robe Doors Location: Brisbane Annual salary: $79,499 annually plus vehicle Employment: Full-Time , Visa Sponsorship Available A leading glazing specialist in Brisbane i..."
   },
   {
-    "id": "adzuna-5918561458",
-    "title": "Business Operations & Office Manager",
-    "company": "Hays",
-    "logoInitial": "H",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "139999",
-    "posted": "2026-10-08",
-    "slug": "sydney-business-operations-office-manager-482-186-sponsorship",
-    "url": "jobs/sydney-business-operations-office-manager-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5918561458?se=HsNRREXD8RGRp-cPGAs4Ig&utm_medium=api&utm_source=13c876f1&v=217C700BD6D79A0287FECBBFDABB2C6B78505BA3",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5918561077",
-    "title": "Talent Acquisition Specialist",
-    "company": "Hays",
-    "logoInitial": "H",
-    "location": "Brisbane, QLD",
-    "state": "QLD",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "253399",
-    "posted": "2026-10-08",
-    "slug": "brisbane-talent-acquisition-specialist-482-494-sponsorship",
-    "url": "jobs/brisbane-talent-acquisition-specialist-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5918561077?se=HsNRREXD8RGRp-cPGAs4Ig&utm_medium=api&utm_source=13c876f1&v=689F120F19394F25E6D0224ABB34C449F786EDB1",
-    "description": ""
-  },
-  {
     "id": "adzuna-5917981279",
     "title": "Senior Software Developer - Front End",
     "company": "Caterpillar Inc.",
@@ -10741,136 +10741,6 @@ const JOBS_DATA = [
     "slug": "sydney-senior-software-developer-full-stack-482-186-sponsorship",
     "url": "jobs/sydney-senior-software-developer-full-stack-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5917979943?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5917979447",
-    "title": "Sales Development Representative, ANZ",
-    "company": "Harvey",
-    "logoInitial": "H",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "225113",
-    "posted": "2026-10-08",
-    "slug": "sydney-sales-development-representative-anz-482-186-sponsorship",
-    "url": "jobs/sydney-sales-development-representative-anz-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5917979447?se=HsNRREXD8RGRp-cPGAs4Ig&utm_medium=api&utm_source=13c876f1&v=D3524F922E88F5BB2826E50148D3BC0CC8910EDC",
-    "description": ""
-  },
-  {
-    "id": "jooble-31133491301133625",
-    "title": "Senior Business Analyst",
-    "company": "ASX Limited",
-    "logoInitial": "A",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "technology",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "261111",
-    "posted": "2026-10-08",
-    "slug": "sydney-senior-business-analyst-482-186-sponsorship",
-    "url": "jobs/sydney-senior-business-analyst-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/31133491301133625",
-    "description": ""
-  },
-  {
-    "id": "jooble--1534773662634965216",
-    "title": "Lead Business Analyst",
-    "company": "ASX Limited",
-    "logoInitial": "A",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "technology",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "261111",
-    "posted": "2026-10-08",
-    "slug": "sydney-lead-business-analyst-482-186-sponsorship",
-    "url": "jobs/sydney-lead-business-analyst-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-1534773662634965216",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5916804533",
-    "title": "Physiotherapist",
-    "company": "Mediix",
-    "logoInitial": "M",
-    "location": "Melbourne, VIC",
-    "state": "VIC",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "252511",
-    "posted": "2026-10-07",
-    "slug": "melbourne-physiotherapist-full-time-15h-from-melbourne-cbd-visa-sponsorship-482-186-sponsorship",
-    "url": "jobs/melbourne-physiotherapist-full-time-15h-from-melbourne-cbd-visa-sponsorship-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5916804533?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5916804534",
-    "title": "Physiotherapist",
-    "company": "Mediix",
-    "logoInitial": "M",
-    "location": "Adelaide, SA",
-    "state": "SA",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "252511",
-    "posted": "2026-10-07",
-    "slug": "adelaide-physiotherapist-full-time-sponsorship-regional-sa-482-494-sponsorship",
-    "url": "jobs/adelaide-physiotherapist-full-time-sponsorship-regional-sa-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5916804534?utm_medium=api&utm_source=13c876f1",
     "description": ""
   },
   {
@@ -10952,110 +10822,6 @@ const JOBS_DATA = [
     "description": ""
   },
   {
-    "id": "adzuna-5911279023",
-    "title": "Assistant in Nursing - Moree",
-    "company": "Whiddon",
-    "logoInitial": "W",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254415",
-    "posted": "2026-10-04",
-    "slug": "sydney-assistant-in-nursing-moree-482-186-sponsorship",
-    "url": "jobs/sydney-assistant-in-nursing-moree-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5911279023?se=HsNRREXD8RGRp-cPGAs4Ig&utm_medium=api&utm_source=13c876f1&v=078307EC5B4D96CE03315670DC89D4D4B7F4619E",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5911027130",
-    "title": "Assistant in Nursing - Kyogle",
-    "company": "Whiddon",
-    "logoInitial": "W",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254415",
-    "posted": "2026-10-04",
-    "slug": "sydney-assistant-in-nursing-kyogle-482-186-sponsorship",
-    "url": "jobs/sydney-assistant-in-nursing-kyogle-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5911027130?se=HsNRREXD8RGRp-cPGAs4Ig&utm_medium=api&utm_source=13c876f1&v=666DDD83DD3D8E707D2470B0775CE4412F12144C",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5911007167",
-    "title": "Head Chef - Coffs Harbour Grange Care Community",
-    "company": "Opal HealthCare",
-    "logoInitial": "O",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "hospitality",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "351311",
-    "posted": "2026-10-04",
-    "slug": "sydney-head-chef-coffs-harbour-grange-care-community-482-186-sponsorship",
-    "url": "jobs/sydney-head-chef-coffs-harbour-grange-care-community-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5911007167?se=MpL3UUXD8RGKlPimNLdoEw&utm_medium=api&utm_source=13c876f1&v=F6F3919DBA957DA160BF7BC276E6A142FA1265D8",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5909305682",
-    "title": "Restaurant Reservations",
-    "company": "Cafe Sydney",
-    "logoInitial": "C",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-10-03",
-    "slug": "sydney-restaurant-reservations-482-186-sponsorship",
-    "url": "jobs/sydney-restaurant-reservations-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5909305682?se=HsNRREXD8RGRp-cPGAs4Ig&utm_medium=api&utm_source=13c876f1&v=9AF0938BC210AB97CA0A02AA67DCC741EA04CCA7",
-    "description": ""
-  },
-  {
     "id": "adzuna-5909305360",
     "title": "Deployment Lead",
     "company": "Copeland",
@@ -11106,32 +10872,6 @@ const JOBS_DATA = [
     "url": "jobs/gold-coast-associate-lecturer-level-a-nursing-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5909305100?utm_medium=api&utm_source=13c876f1",
     "description": "Company Description Every institution values excellence. What matters most is why. Griffith was created to be a different type of university. You’ll find we’re about leading research, academic excellence, and the transfo..."
-  },
-  {
-    "id": "adzuna-5904687649",
-    "title": "Payroll Intern",
-    "company": "TFE Hotels",
-    "logoInitial": "T",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "finance",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "221111",
-    "posted": "2026-10-01",
-    "slug": "sydney-payroll-intern-482-186-sponsorship",
-    "url": "jobs/sydney-payroll-intern-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5904687649?se=MpL3UUXD8RGKlPimNLdoEw&utm_medium=api&utm_source=13c876f1&v=A42C77A8F177EECB2464C55C976299242E8DF558",
-    "description": ""
   },
   {
     "id": "adzuna-5904661100",
@@ -11186,136 +10926,6 @@ const JOBS_DATA = [
     "description": ""
   },
   {
-    "id": "adzuna-5903370316",
-    "title": "GTS General Adjuster",
-    "company": "Crawford",
-    "logoInitial": "C",
-    "location": "Perth, WA",
-    "state": "WA",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-30",
-    "slug": "perth-gts-general-adjuster-482-494-sponsorship",
-    "url": "jobs/perth-gts-general-adjuster-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5903370316?se=HsNRREXD8RGRp-cPGAs4Ig&utm_medium=api&utm_source=13c876f1&v=1A105A85C4329CD4720CF54664AD0B6FA04ECFB9",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5903369191",
-    "title": "Casualty Schemes Lead, Australia",
-    "company": "AIG Insurance",
-    "logoInitial": "A",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-30",
-    "slug": "sydney-casualty-schemes-lead-australia-482-186-sponsorship",
-    "url": "jobs/sydney-casualty-schemes-lead-australia-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5903369191?se=KEesR0XD8RGFeJNPAywTzg&utm_medium=api&utm_source=13c876f1&v=00AC6780CDEC33E65DF6AB8D863D3162DB8ABB58",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5903366811",
-    "title": "GTS General Adjuster",
-    "company": "Crawford",
-    "logoInitial": "C",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-30",
-    "slug": "sydney-gts-general-adjuster-482-186-sponsorship",
-    "url": "jobs/sydney-gts-general-adjuster-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5903366811?se=HsNRREXD8RGRp-cPGAs4Ig&utm_medium=api&utm_source=13c876f1&v=714D2739653F825C31B8D907E9FF942EB1E487FD",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5903366239",
-    "title": "GTS General Adjuster",
-    "company": "Crawford",
-    "logoInitial": "C",
-    "location": "Adelaide, SA",
-    "state": "SA",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-30",
-    "slug": "adelaide-gts-general-adjuster-482-494-sponsorship",
-    "url": "jobs/adelaide-gts-general-adjuster-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5903366239?se=HsNRREXD8RGRp-cPGAs4Ig&utm_medium=api&utm_source=13c876f1&v=31E3E158C16524C55F90E68AE8BCD7C6383FD821",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5903365374",
-    "title": "Senior Liability Adjuster",
-    "company": "Crawford",
-    "logoInitial": "C",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-30",
-    "slug": "sydney-senior-liability-adjuster-482-186-sponsorship",
-    "url": "jobs/sydney-senior-liability-adjuster-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5903365374?se=YrZYQkXD8RGYlKz4wh8B5A&utm_medium=api&utm_source=13c876f1&v=EFB02896FC1CBD2029F23F44166F2B49C0D75912",
-    "description": ""
-  },
-  {
     "id": "adzuna-5903363971",
     "title": "Heavy Vehicle / Truck Driver (HR / HC / MC)",
     "company": "Digital Aicademy",
@@ -11340,32 +10950,6 @@ const JOBS_DATA = [
     "url": "jobs/melbourne-heavy-vehicle-truck-driver-hr-hc-mc-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5903363971?utm_medium=api&utm_source=13c876f1",
     "description": "Position Title: Heavy Vehicle / Truck Driver (HR / HC / MC) Location: Melbourne, Victoria, Australia Employment Type: Full-Time Salary: Up to $79,500-$85,000 AUD per annum (approx. ₹50 Lakhs INR)  12% Superannuation  Dri..."
-  },
-  {
-    "id": "adzuna-5903362017",
-    "title": "General Adjuster",
-    "company": "Crawford",
-    "logoInitial": "C",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-30",
-    "slug": "sydney-general-adjuster-482-186-sponsorship",
-    "url": "jobs/sydney-general-adjuster-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5903362017?se=HsNRREXD8RGRp-cPGAs4Ig&utm_medium=api&utm_source=13c876f1&v=FCE57FDED639DC49A0F5FA27FCAB8CFD0819F409",
-    "description": ""
   },
   {
     "id": "adzuna-5903358259",
@@ -11420,162 +11004,6 @@ const JOBS_DATA = [
     "description": ""
   },
   {
-    "id": "adzuna-5903344713",
-    "title": "O&G Consultant - Regional NSW",
-    "company": "Mediix",
-    "logoInitial": "M",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-30",
-    "slug": "sydney-og-consultant-regional-nsw-482-186-sponsorship",
-    "url": "jobs/sydney-og-consultant-regional-nsw-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5903344713?se=YrZYQkXD8RGYlKz4wh8B5A&utm_medium=api&utm_source=13c876f1&v=C325493F1ECDFA8169B51931ED865E4A4F1C48D3",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5903344051",
-    "title": "One Advisory",
-    "company": "Calculated Solutions",
-    "logoInitial": "C",
-    "location": "Adelaide, SA",
-    "state": "SA",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-30",
-    "slug": "adelaide-one-advisory-482-494-sponsorship",
-    "url": "jobs/adelaide-one-advisory-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5903344051?se=YrZYQkXD8RGYlKz4wh8B5A&utm_medium=api&utm_source=13c876f1&v=824C0A740A1D2A7FF9E6FF495CF3CD2A48A5BA35",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5903341536",
-    "title": "HR and Recruitment Co-rdinator",
-    "company": "National Health Recruitment",
-    "logoInitial": "N",
-    "location": "Perth, WA",
-    "state": "WA",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "223112",
-    "posted": "2026-09-30",
-    "slug": "perth-hr-and-recruitment-co-rdinator-482-494-sponsorship",
-    "url": "jobs/perth-hr-and-recruitment-co-rdinator-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5903341536?se=HsNRREXD8RGRp-cPGAs4Ig&utm_medium=api&utm_source=13c876f1&v=83222F4EF92FD67F6D4D5C9099C7D4446591BDE8",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5903339961",
-    "title": "Senior Business Analyst (Process)",
-    "company": "LVT People",
-    "logoInitial": "L",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "technology",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "261111",
-    "posted": "2026-09-30",
-    "slug": "sydney-senior-business-analyst-process-482-186-sponsorship",
-    "url": "jobs/sydney-senior-business-analyst-process-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5903339961?se=HsNRREXD8RGRp-cPGAs4Ig&utm_medium=api&utm_source=13c876f1&v=8304160E040584151FC8DDDDA790B5150E195E49",
-    "description": ""
-  },
-  {
-    "id": "adzuna-5903339470",
-    "title": "Recruitment Consultant",
-    "company": "Red Earth Recruitment",
-    "logoInitial": "R",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "223112",
-    "posted": "2026-09-30",
-    "slug": "sydney-recruitment-consultant-482-186-sponsorship",
-    "url": "jobs/sydney-recruitment-consultant-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5903339470?se=ugSVUEXD8RGKlPimNLdoEw&utm_medium=api&utm_source=13c876f1&v=DA29D1A42DE9383DCC5DBA2B16DE0DB9FB75892D",
-    "description": ""
-  },
-  {
-    "id": "jooble--4203461732050595105",
-    "title": "Delivery Lead, compliance and governance (12MFTC)",
-    "company": "ASX Limited",
-    "logoInitial": "A",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-29",
-    "slug": "sydney-delivery-lead-compliance-and-governance-12mftc-482-186-sponsorship",
-    "url": "jobs/sydney-delivery-lead-compliance-and-governance-12mftc-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-4203461732050595105",
-    "description": ""
-  },
-  {
     "id": "jooble--7015965452741628787",
     "title": "Head of Data Platform Engineering & Delivery",
     "company": "ASX Limited",
@@ -11600,32 +11028,6 @@ const JOBS_DATA = [
     "url": "jobs/sydney-head-of-data-platform-engineering-delivery-482-186-sponsorship.html",
     "apply_url": "https://jooble.org/jdp/-7015965452741628787",
     "description": " ASX: Powering Australia's financial markets  Why join the ASX?\r\n When you join ASX, you’re joining a company with a strong purpose – to power a stronger economic future by enabling a fair and dynamic marketplace for all..."
-  },
-  {
-    "id": "adzuna-5900303755",
-    "title": "Regional Manager Customer Value Enablement",
-    "company": "Caterpillar Inc.",
-    "logoInitial": "C",
-    "location": "Brisbane, QLD",
-    "state": "QLD",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-27",
-    "slug": "brisbane-regional-manager-customer-value-enablement-482-494-sponsorship",
-    "url": "jobs/brisbane-regional-manager-customer-value-enablement-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5900303755?se=HsNRREXD8RGRp-cPGAs4Ig&utm_medium=api&utm_source=13c876f1&v=3C7B716EDBE10C87AC1E250914D1A283B8C1FAAF",
-    "description": ""
   },
   {
     "id": "adzuna-5900303172",
@@ -11654,32 +11056,6 @@ const JOBS_DATA = [
     "description": ""
   },
   {
-    "id": "adzuna-5896453219",
-    "title": "Registered Nurse Swansea Part Time / Casual",
-    "company": "Celebrate Health Care",
-    "logoInitial": "C",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254415",
-    "posted": "2026-09-24",
-    "slug": "sydney-registered-nurse-swansea-part-time-casual-482-186-sponsorship",
-    "url": "jobs/sydney-registered-nurse-swansea-part-time-casual-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5896453219?se=HsNRREXD8RGRp-cPGAs4Ig&utm_medium=api&utm_source=13c876f1&v=B7E9F08E6261A012F1EAD51F1C55280FD8E00296",
-    "description": ""
-  },
-  {
     "id": "adzuna-5896056643",
     "title": "Specialist Consultant - Psychiatry",
     "company": "Medrecruit",
@@ -11704,32 +11080,6 @@ const JOBS_DATA = [
     "url": "jobs/melbourne-specialist-consultant-psychiatry-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5896056643?utm_medium=api&utm_source=13c876f1",
     "description": "Consultant Psychiatrist – Inpatient Mental Health Location: Albury Wodonga, NSW/VIC Border Region, Australia Employment Type: Permanent Full-Time (part-time hours negotiable) Start Date: Negotiable Salary: Competitive (a..."
-  },
-  {
-    "id": "adzuna-5893966177",
-    "title": "English & Drama Teacher",
-    "company": "Technical Focus Pty Ltd t/as Talent Focus",
-    "logoInitial": "T",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$90,000 - $130,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "241411",
-    "posted": "2026-09-22",
-    "slug": "sydney-english-drama-teacher-482-186-sponsorship",
-    "url": "jobs/sydney-english-drama-teacher-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5893966177?utm_medium=api&utm_source=13c876f1",
-    "description": ""
   },
   {
     "id": "adzuna-5887140715",
