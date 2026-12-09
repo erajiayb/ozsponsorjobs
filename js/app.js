@@ -6,6 +6,32 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-5995336462",
+    "title": "General Practitioner | Gympie QLD (10004358)",
+    "company": "HEALTH WORKFORCE QUEENSLAND",
+    "logoInitial": "H",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-12-09",
+    "slug": "sydney-general-practitioner-gympie-qld-10004358-482-186-sponsorship",
+    "url": "jobs/sydney-general-practitioner-gympie-qld-10004358-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5995336462?utm_medium=api&utm_source=13c876f1",
+    "description": "Position Highlights Established, locally owned mixed billing practice with experienced GP, nursing and administration support Flexible full-time or part-time hours with no after-hours requirements Relocation assistance a..."
+  },
+  {
     "id": "adzuna-5994785891",
     "title": "Associate, Migration Services",
     "company": "BDO",
@@ -108,6 +134,32 @@ const JOBS_DATA = [
     "url": "jobs/sydney-sr-staff-site-reliability-engineer-482-186-sponsorship.html",
     "apply_url": "https://jooble.org/jdp/3651512386132099400",
     "description": " Join the company that’s building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the world’s biggest enterprises, including half of the Fortune 100, to bridge the ..."
+  },
+  {
+    "id": "adzuna-5994391835",
+    "title": "Experienced Artisan Baker",
+    "company": "Thoroughbread Pty Ltd",
+    "logoInitial": "T",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "hospitality",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$80,000 - $100,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "351111",
+    "posted": "2026-12-08",
+    "slug": "sydney-experienced-artisan-baker-482-186-sponsorship",
+    "url": "jobs/sydney-experienced-artisan-baker-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5994391835?utm_medium=api&utm_source=13c876f1",
+    "description": "About the Job What we offer Salary of $80,000–$100,000, depending on experience Superannuation on top of salary Car allowance, so you can travel to work in your own vehicle A state-of-the-art bakery with the latest equip..."
   },
   {
     "id": "adzuna-5994075216",
