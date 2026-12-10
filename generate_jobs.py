@@ -1341,7 +1341,7 @@ def build_rich_article_content(job: dict, location_breadcrumb_url: str) -> tuple
     salary_guide_text = (
         occ_hub.get("salary_guide")
         if occ_hub and occ_hub.get("salary_guide")
-        else "TSMIT $73,150 AUD + Super (the minimum salary threshold for sponsored roles)"
+        else "TSMIT $79,423 AUD + Super (the minimum salary threshold for sponsored roles)"
     )
 
     # Format official duties list
@@ -1541,7 +1541,7 @@ def build_rich_article_content(job: dict, location_breadcrumb_url: str) -> tuple
       <!-- Section 5: Remuneration & TSMIT Compliance -->
       <h2>4. Remuneration & Australian Fair Work Standards</h2>
       <p>
-        All Standard Business Sponsors in Australia must guarantee that employee remuneration satisfies the <strong>Temporary Skilled Migration Income Threshold (TSMIT - $73,150+ AUD)</strong> and complies with the Annual Market Salary Rate (AMSR):
+        All Standard Business Sponsors in Australia must guarantee that employee remuneration satisfies the <strong>Temporary Skilled Migration Income Threshold (TSMIT - $79,423+ AUD)</strong> and complies with the Annual Market Salary Rate (AMSR):
       </p>
       
       <!-- Interactive TSMIT Remuneration & Compliance Assessment Box -->
@@ -1550,10 +1550,10 @@ def build_rich_article_content(job: dict, location_breadcrumb_url: str) -> tuple
           <span style="font-weight:700; color:var(--color-primary); font-size:1.05rem;">
             &#10004; TSMIT Remuneration & Migration Compliance Assessment
           </span>
-          <span class="tsmit-badge-pass">TSMIT baseline: $73,150 AUD</span>
+          <span class="tsmit-badge-pass">TSMIT baseline: $79,423 AUD</span>
         </div>
         <p style="font-size:0.9rem; color:var(--color-text-secondary); margin-bottom:0.75rem;">
-          The Australian Department of Home Affairs mandates that all employer-sponsored overseas workers earn at or above the statutory <strong>TSMIT ($73,150 AUD)</strong> baseline:
+          The Australian Department of Home Affairs mandates that all employer-sponsored overseas workers earn at or above the statutory <strong>TSMIT ($79,423 AUD)</strong> baseline:
         </p>
         <div class="tsmit-grid">
           <div class="tsmit-col">
@@ -1562,10 +1562,10 @@ def build_rich_article_content(job: dict, location_breadcrumb_url: str) -> tuple
           </div>
           <div class="tsmit-col">
             <span class="label">TSMIT Legal Floor</span>
-            <span class="value">$73,150 AUD</span>
+            <span class="value">$79,423 AUD</span>
           </div>
           <div class="tsmit-col">
-            <span class="label">Statutory Super (11.5%)</span>
+            <span class="label">Statutory Super (12%)</span>
             {('<span class="value">+' + format(est_super, ',') + ' AUD</span>') if est_super is not None else '<span class="value">—</span>'}
           </div>
           <div class="tsmit-col">
@@ -1577,7 +1577,7 @@ def build_rich_article_content(job: dict, location_breadcrumb_url: str) -> tuple
 
       <ul>
         {('<li><strong>Offered Salary:</strong> ' + sal_display + '</li>') if sal_display else '<li><strong>Offered Salary:</strong> Not specified in the listing.</li>'}
-        <li><strong>Superannuation:</strong> In accordance with Australian statutory requirements, an additional 11.5% - 12% employer superannuation fund contribution is paid over and above base earnings into an approved complying fund.</li>
+        <li><strong>Superannuation:</strong> In accordance with Australian statutory requirements, an additional 12% employer superannuation fund contribution is paid over and above base earnings into an approved complying fund.</li>
         <li><strong>Industry Benchmark:</strong> {salary_guide_text}</li>
       </ul>
       {regional_p}
@@ -1633,7 +1633,7 @@ def build_rich_article_content(job: dict, location_breadcrumb_url: str) -> tuple
 <p><strong>Australian Visa Pathways:</strong> Supported under {', '.join(job.get('visa_labels', ['Subclass 482 TSS', 'Subclass 186 ENS']))}. Eligible for accredited employer nomination and permanent residency transition.</p>
 <p><strong>ANZSCO Classification:</strong> {('ANZSCO ' + occ['anzsco'] + ' - ' + occ['title'] + ' (Assessing Authority: ' + occ['authority'] + ').') if occ['anzsco'] else 'Occupation not classified under ANZSCO.'}</p>
 <p><strong>Core Responsibilities:</strong> {duties_summary_for_schema}</p>
-<p><strong>Remuneration:</strong> {('Offered salary ' + sal_display + ' (compliant with the TSMIT $73,150+ AUD statutory minimum plus statutory superannuation).') if sal_display else 'Salary not specified in the listing; the role must meet the TSMIT $73,150+ AUD statutory minimum.'}</p>
+<p><strong>Remuneration:</strong> {('Offered salary ' + sal_display + ' (compliant with the TSMIT $79,423+ AUD statutory minimum plus statutory superannuation).') if sal_display else 'Salary not specified in the listing; the role must meet the TSMIT $79,423+ AUD statutory minimum.'}</p>
 <p><strong>Candidate Requirements:</strong> {qual_text} {eng_text}</p>"""
 
     job_schema = {
@@ -2258,7 +2258,7 @@ def render_job_page_html(job: dict, slug: str, related_jobs: list[tuple[dict, st
             <h3 style="font-size:1.05rem; font-weight:800; color:var(--color-primary); margin:0;">Check Sponsorship Eligibility</h3>
           </div>
           <p style="font-size:0.85rem; color:#334155; line-height:1.45; margin-bottom:0.85rem;">
-            Wondering if you qualify for Subclass 482 TSS or 186 ENS? Check your occupation, salary threshold ($73,150 TSMIT), and visa eligibility in under 2 minutes.
+            Wondering if you qualify for Subclass 482 TSS or 186 ENS? Check your occupation, salary threshold ($79,423 TSMIT), and visa eligibility in under 2 minutes.
           </p>
           <a href="../calculator/" class="btn btn-primary" style="display:flex; align-items:center; justify-content:center; gap:0.4rem; width:100%; font-size:0.875rem; font-weight:700; padding:0.65rem 1rem; text-decoration:none; box-shadow:0 2px 4px rgba(0,0,0,0.08); border-radius:var(--radius-md);">
             <span>Launch Eligibility Quiz</span>
@@ -2518,7 +2518,7 @@ def render_hub_page_html(hub: dict, matching_jobs: list[tuple[dict, str]], hub_t
             </div>
             <div style="background:var(--color-bg); padding:1rem 1.25rem; border-radius:var(--radius-md); border:1px solid var(--color-border);">
               <span style="color:var(--color-primary); display:block; font-size:0.8rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; margin-bottom:0.25rem;">Remuneration Benchmark</span>
-              <strong style="font-size:0.95rem; color:var(--color-text);">{hub.get('salary_guide', 'TSMIT $73,150+ AUD')}</strong>
+              <strong style="font-size:0.95rem; color:var(--color-text);">{hub.get('salary_guide', 'TSMIT $79,423+ AUD')}</strong>
             </div>
           </div>
 
@@ -3008,7 +3008,7 @@ def render_occupations_index_html(active_jobs: list[tuple[dict, str]]) -> str:
         In-Demand Australian Skilled Occupations &amp; Visa Sponsorship Directory
       </h1>
       <p style="color:#e2e8f0; font-size:1.1rem; max-width:860px; line-height:1.6;">
-        Explore 43 Australian skilled occupations eligible for employer sponsorship under Subclass 482 TSS, Subclass 186 ENS Direct PR, and Subclass 494 Regional visas. Compare assessing authorities, salary thresholds (TSMIT $73,150+), and live open vacancies.
+        Explore 43 Australian skilled occupations eligible for employer sponsorship under Subclass 482 TSS, Subclass 186 ENS Direct PR, and Subclass 494 Regional visas. Compare assessing authorities, salary thresholds (TSMIT $79,423+), and live open vacancies.
       </p>
     </div>
   </section>
