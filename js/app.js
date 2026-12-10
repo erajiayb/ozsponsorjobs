@@ -6,6 +6,32 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-5996885415",
+    "title": "Physiotherapist -Byron Bay, NSW",
+    "company": "Retrain Health",
+    "logoInitial": "R",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "252511",
+    "posted": "2026-12-10",
+    "slug": "sydney-physiotherapist-byron-bay-nsw-482-186-sponsorship",
+    "url": "jobs/sydney-physiotherapist-byron-bay-nsw-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5996885415?utm_medium=api&utm_source=13c876f1",
+    "description": "Looking for your next opportunity in Byron Bay? Retrain Health is looking for an AHPRA-registered Physiotherapist to join our allied health team. Our clinic has been caring for the local community since 2011, and we have..."
+  },
+  {
     "id": "adzuna-5996642425",
     "title": "ECC Specialist (Emergency & Critical Care)",
     "company": "Veterinary Emergency Care Australia Pty",
@@ -56,6 +82,32 @@ const JOBS_DATA = [
     "url": "jobs/gold-coast-chefs-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5996253827?utm_medium=api&utm_source=13c876f1",
     "description": "Full-time Chef Runaway Bay Gold Coast, QLD $30-34 p/h depending on experience 12% of superannuation The Benefits 7-day roster, 38 hour working week with a rotation of day and evening shifts Free carparking Uniform provid..."
+  },
+  {
+    "id": "adzuna-5996248949",
+    "title": "Specialist Small Animal Surgeon",
+    "company": "Veterinary Emergency Care Australia Pty",
+    "logoInitial": "V",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-12-10",
+    "slug": "sydney-specialist-small-animal-surgeon-482-186-sponsorship",
+    "url": "jobs/sydney-specialist-small-animal-surgeon-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5996248949?utm_medium=api&utm_source=13c876f1",
+    "description": "SPECIALIST SMALL ANIMAL SURGEON Veterinary Emergency Care Australia (VECA) ABOUT VECA Veterinary Emergency Care Australia operates two state-of-the-art 24/7 emergency and specialist veterinary hospitals across New South ..."
   },
   {
     "id": "adzuna-5995336462",
