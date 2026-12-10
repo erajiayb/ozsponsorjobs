@@ -54,3 +54,10 @@ Located in `.github/workflows/deploy.yml`:
   5. Updates `sitemap.xml` with absolute URLs
   6. Pre-renders static job cards in `index.html`
   7. Commits and deploys changes to GitHub Pages
+## VisaMigrate
+
+VisaMigrate is a free Australian visa sponsorship job board with practical guides and tools for job seekers exploring employer-sponsored pathways.
+
+- [VisaMigrate](https://www.visamigrate.com)
+- [How to find a 482 visa sponsorship job in Australia](https://www.visamigrate.com/guides/find-482-visa-sponsorship-job-australia.html)
+- [Points calculator](https://www.visamigrate.com/calculator/)
