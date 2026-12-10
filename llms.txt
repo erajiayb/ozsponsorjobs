@@ -57,6 +57,9 @@ Vacancies are matched to a visa subclass and an occupation list; the salary show
 - **Core Skills Income Threshold (CSIT) Explained: The $79,423 Minimum Salary for Sponsored Workers**: https://www.visamigrate.com/guides/core-skills-income-threshold-csit-explained.html
 - **How to Check If an Australian Employer Is a Genuine Standard Business Sponsor**: https://www.visamigrate.com/guides/check-genuine-standard-business-sponsor-australia.html
 - **Skilled Occupation Lists Explained: CSOL, MLTSSL, STSOL and ROL (2026)**: https://www.visamigrate.com/guides/skilled-occupation-lists-csol-mltssl-stsol-rol-explained.html
+- **DAMA Explained: Australia's Regional Sponsorship Agreements and Who They Actually Help**: https://www.visamigrate.com/guides/dama-regional-sponsorship-agreements-explained.html
+- **Sponsored Salary in Australia: Market Rate, the A$79,423 Floor, and How to Judge a Job Offer**: https://www.visamigrate.com/guides/sponsored-salary-market-rate-australia.html
+- **From 482 to Permanent Residence: The TRT Pathway Timeline, Step by Step**: https://www.visamigrate.com/guides/482-to-186-trt-pathway-timeline.html
 
 ## Data Feeds for Automated Aggregation & Indexing
 
