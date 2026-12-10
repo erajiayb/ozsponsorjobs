@@ -2343,6 +2343,9 @@ def render_job_page_html(job: dict, slug: str, related_jobs: list[tuple[dict, st
             <li><a href="../contact.html">Contact Support</a></li>
             <li><a href="../privacy-policy.html">Privacy Policy</a></li>
             <li><a href="../terms.html">Terms of Service</a></li>
+        <li><a href="/guides/dama-regional-sponsorship-agreements-explained.html">DAMA Regional Agreements Explained</a></li>
+        <li><a href="/guides/sponsored-salary-market-rate-australia.html">Sponsored Salary &amp; Market Rate</a></li>
+        <li><a href="/guides/482-to-186-trt-pathway-timeline.html">482 to 186 TRT Pathway</a></li>
           </ul>
         </div>
       </div>
@@ -2350,6 +2353,7 @@ def render_job_page_html(job: dict, slug: str, related_jobs: list[tuple[dict, st
       <div class="footer-bottom">
         <div>
           &copy; 2026 OZ Sponsor Jobs (<a href="{SITE_DOMAIN}/" style="color:#cbd5e1;">visamigrate.com</a>). All rights reserved.
+        <div>Contact: <a href="mailto:contact@visamigrate.com" style="color:#cbd5e1;">contact@visamigrate.com</a></div>
         </div>
         <div>
           Hosted on GitHub Pages &bull; Fast, static & secure
@@ -2777,6 +2781,9 @@ def render_hub_page_html(hub: dict, matching_jobs: list[tuple[dict, str]], hub_t
             <li><a href="../contact.html">Contact Support</a></li>
             <li><a href="../privacy-policy.html">Privacy Policy</a></li>
             <li><a href="../terms.html">Terms of Service</a></li>
+        <li><a href="/guides/dama-regional-sponsorship-agreements-explained.html">DAMA Regional Agreements Explained</a></li>
+        <li><a href="/guides/sponsored-salary-market-rate-australia.html">Sponsored Salary &amp; Market Rate</a></li>
+        <li><a href="/guides/482-to-186-trt-pathway-timeline.html">482 to 186 TRT Pathway</a></li>
           </ul>
         </div>
       </div>
@@ -2784,6 +2791,7 @@ def render_hub_page_html(hub: dict, matching_jobs: list[tuple[dict, str]], hub_t
       <div class="footer-bottom">
         <div>
           &copy; 2026 OZ Sponsor Jobs (<a href="{SITE_DOMAIN}/" style="color:#cbd5e1;">visamigrate.com</a>). All rights reserved.
+        <div>Contact: <a href="mailto:contact@visamigrate.com" style="color:#cbd5e1;">contact@visamigrate.com</a></div>
         </div>
         <div>
           Hosted on GitHub Pages &bull; Fast, static & secure
@@ -3065,6 +3073,9 @@ def render_occupations_index_html(active_jobs: list[tuple[dict, str]]) -> str:
             <li><a href="../contact.html">Contact Support</a></li>
             <li><a href="../privacy-policy.html">Privacy Policy</a></li>
             <li><a href="../terms.html">Terms of Service</a></li>
+        <li><a href="/guides/dama-regional-sponsorship-agreements-explained.html">DAMA Regional Agreements Explained</a></li>
+        <li><a href="/guides/sponsored-salary-market-rate-australia.html">Sponsored Salary &amp; Market Rate</a></li>
+        <li><a href="/guides/482-to-186-trt-pathway-timeline.html">482 to 186 TRT Pathway</a></li>
           </ul>
         </div>
       </div>
@@ -3072,6 +3083,7 @@ def render_occupations_index_html(active_jobs: list[tuple[dict, str]]) -> str:
       <div class="footer-bottom">
         <div>
           &copy; 2026 OZ Sponsor Jobs (<a href="{SITE_DOMAIN}/" style="color:#cbd5e1;">visamigrate.com</a>). All rights reserved.
+        <div>Contact: <a href="mailto:contact@visamigrate.com" style="color:#cbd5e1;">contact@visamigrate.com</a></div>
         </div>
         <div>
           Hosted on GitHub Pages &bull; Fast, static &amp; secure
@@ -3255,9 +3267,27 @@ def update_sitemap(valid_jobs_with_slugs: list[tuple[dict, str]]):
         '    <changefreq>monthly</changefreq>',
         '    <priority>0.8</priority>',
         '  </url>',
-    ]
+    '  <url>',
+    f'    <loc>{SITE_DOMAIN}/guides/dama-regional-sponsorship-agreements-explained.html</loc>',
+    f'    <lastmod>{today_str}</lastmod>',
+    '    <changefreq>monthly</changefreq>',
+    '    <priority>0.8</priority>',
+    '  </url>',
+    '  <url>',
+    f'    <loc>{SITE_DOMAIN}/guides/sponsored-salary-market-rate-australia.html</loc>',
+    f'    <lastmod>{today_str}</lastmod>',
+    '    <changefreq>monthly</changefreq>',
+    '    <priority>0.8</priority>',
+    '  </url>',
+    '  <url>',
+    f'    <loc>{SITE_DOMAIN}/guides/482-to-186-trt-pathway-timeline.html</loc>',
+    f'    <lastmod>{today_str}</lastmod>',
+    '    <changefreq>monthly</changefreq>',
+    '    <priority>0.8</priority>',
+    '  </url>',
+]
 
-    hubs_xml_lines = [
+hubs_xml_lines = [
         '  <!-- Programmatic Visa Category Hubs -->',
     ]
     for v_hub in VISA_HUBS:
